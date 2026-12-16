@@ -5,13 +5,13 @@ Independent research on measured gas-turbine CO and NOx, physically motivated re
 ## Data and evidence
 [UCI Gas Turbine CO and NOx Emission Data Set](https://archive.ics.uci.edu/dataset/551/gas+turbine+co+and+nox+emission+data+set), DOI [10.24432/C5WC95](https://doi.org/10.24432/C5WC95), CC BY 4.0. 36,733 hourly aggregated observations, one turbine in Turkey, 2011–2015. Train 2011–2013 (22,191); evaluate 2014–2015 (14,542); forward development checks on 2012 and 2013. No fabricated timestamps. Source archive and five member SHA-256 values are checked. The public repository downloads the archive from UCI rather than redistributing the binary.
 
-## Prior local study results
+## Verified baseline results
 | Target | Training mean RMSE | Ridge | Histogram boosting |
 |---|---:|---:|---:|
 | CO | 2.225 | 1.705 | 1.484 |
 | NOx | 13.758 | 9.053 | 13.435 |
 
-Units: source-reported mg/m³; reference conditions unresolved. These are prior local results (14 tests passed), not a claim that the public repository has yet passed CI. The initial public import reconstructs the benchmark source, metrics and workflow; previous binary figures and prediction CSVs are not yet imported.
+Units: source-reported mg/m³; reference conditions unresolved. The public reconstruction completed the full CI pipeline, verified the original data archive and passed all 14 tests. The downloaded result artifact reproduces the reported RMSE values to the shown precision. See [verified baseline record](docs/baseline-v0.1.md) and its full CI artifact; binary outputs remain in the artifact rather than the Git tree.
 
 The nonlinear model performed better in forward development checks but deteriorated for NOx in 2014–2015. Measured NOx annual mean fell from 70.008 in 2013 to 60.067 in 2014 and 59.891 in 2015. Pooled NOx bias was +3.632 for ridge and +11.285 for boosting. The causes are not identifiable from this dataset.
 
