@@ -1,0 +1,25 @@
+name: Verify empirical emissions benchmark
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python download_data.py
+      - run: python study.py
+      - run: python diagnostics.py
+      - run: python figures.py
+      - run: python -m pytest -q
+      - uses: actions/upload-artifact@v4
+        with:
+          name: empirical-evidence
+          path: |
+            results/
+            figures/

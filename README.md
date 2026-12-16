@@ -1,5 +1,33 @@
 # TurbineEmissionsBench
 
-Open-Energy-Methods research on measured gas-turbine CO and NOx, chronological evaluation and distribution shift. Companion: [CombustionBench](https://github.com/Open-Energy-Methods/CombustionBench) and [ThermoTwin-F](https://github.com/abhijith-sivaprasadan/thermotwin).
+Independent research on measured gas-turbine CO and NOx, physically motivated regression, chronological evaluation and distribution shift. AI-assisted implementation. Companion to [CombustionBench](https://github.com/Open-Energy-Methods/CombustionBench) and [ThermoTwin-F](https://github.com/abhijith-sivaprasadan/thermotwin).
 
-Initial source import in progress; AI-assisted implementation. Single-turbine empirical monitoring research, not a compliance or tuning tool.
+## Data and evidence
+[UCI Gas Turbine CO and NOx Emission Data Set](https://archive.ics.uci.edu/dataset/551/gas+turbine+co+and+nox+emission+data+set), DOI [10.24432/C5WC95](https://doi.org/10.24432/C5WC95), CC BY 4.0. 36,733 hourly aggregated observations, one turbine in Turkey, 2011–2015. Train 2011–2013 (22,191); evaluate 2014–2015 (14,542); forward development checks on 2012 and 2013. No fabricated timestamps. Source archive and five member SHA-256 values are checked. The public repository downloads the archive from UCI rather than redistributing the binary.
+
+## Prior local study results
+| Target | Training mean RMSE | Ridge | Histogram boosting |
+|---|---:|---:|---:|
+| CO | 2.225 | 1.705 | 1.484 |
+| NOx | 13.758 | 9.053 | 13.435 |
+
+Units: source-reported mg/m³; reference conditions unresolved. These are prior local results (14 tests passed), not a claim that the public repository has yet passed CI. The initial public import reconstructs the benchmark source, metrics and workflow; previous binary figures and prediction CSVs are not yet imported.
+
+The nonlinear model performed better in forward development checks but deteriorated for NOx in 2014–2015. Measured NOx annual mean fell from 70.008 in 2013 to 60.067 in 2014 and 59.891 in 2015. Pooled NOx bias was +3.632 for ridge and +11.285 for boosting. The causes are not identifiable from this dataset.
+
+## Method
+Eight physically motivated contemporaneous predictors: ambient temperature, pressure ratio, humidity, inlet-filter pressure-loss fraction, corrected-flow availability proxy, turbine inlet temperature, turbine temperature-drop fraction, and source TEY. Neither pollutant, year, row number, nor ambiguous CDP/GTEP channels is an input. Fixed ridge and histogram boosting settings. Report RMSE, MAE, signed bias, training-P90 tail precision/recall, support-range checks, paired within-year row-block sensitivity, and exploratory feature ablation and annual associations. The row-block ranges are descriptive, not calibrated confidence intervals.
+
+## Reproduce
+```sh
+python -m pip install -r requirements.txt
+python download_data.py
+python study.py
+python diagnostics.py
+python figures.py
+python -m pytest -q
+```
+For a source archive already downloaded from UCI, place the unmodified ZIP at data/uci551_original.zip. The downloader and benchmark validate it against the recorded hash; no hash mismatch is silently accepted. A changed upstream archive requires provenance review.
+
+## Limitations
+One turbine, no exact timestamps, no H2 fraction, no fuel composition or combustor geometry, no established dry/wet or oxygen-reference basis. TEY is a contemporaneous source-reported energy-yield variable, not verified load or power. Corrected-flow availability is a proxy, not measured mass flow. Not forecasting, causal inference, emissions tuning, fleet validation or compliance assessment. The final years were previously used for a separate TEY analysis. Diagnostics reuse the final evaluation and are exploratory. Do not equate UCI total NOx with Cantera NO predictions or calibrate ThermoTwin-F combustion coefficients from these data.

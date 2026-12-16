@@ -1,0 +1,30 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/551/gas+turbine+co+and+nox+emission+data+set",
+  "source_download": "https://archive.ics.uci.edu/static/public/551/gas+turbine+co+and+nox+emission+data+set.zip",
+  "doi": "10.24432/C5WC95",
+  "license": "CC BY 4.0",
+  "original_zip_sha256": "55fdb1acc25f05bd9c77aac285c424e9154ffb0dbf1bbadb56b69a1142231295",
+  "years": {
+    "2011": {
+      "rows": 7411,
+      "original_csv_sha256": "d87ceef9aa59533cc7d924d10de241b1b06ecd11f9b26bab59191ea0f8a76b9a"
+    },
+    "2012": {
+      "rows": 7628,
+      "original_csv_sha256": "be54b9d0e1a7de40c55d32fa489e75de892b000c066b5a09f09a19124ee29100"
+    },
+    "2013": {
+      "rows": 7152,
+      "original_csv_sha256": "13c437bb440ec2045bd12057e6654c41dd4107a661eac16ba2e878e897a08f9e"
+    },
+    "2014": {
+      "rows": 7158,
+      "original_csv_sha256": "c2a03c92c9c3207aad0c6be7de8d9b5b4bfa4720ad0efb2c1f21b6cec4d3f3fa"
+    },
+    "2015": {
+      "rows": 7384,
+      "original_csv_sha256": "9b08f35fde0d4b138232a605db4093c2b8bf9d6757e6f1fbd9534ad616c13591"
+    }
+  },
+  "provenance": "Original UCI archive previously recovered from ThermoTwin-F CI artifact 13743329998; source manifest hashes retained."
+}
