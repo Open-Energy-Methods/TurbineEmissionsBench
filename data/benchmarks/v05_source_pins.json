@@ -1,0 +1,18 @@
+[
+  {
+    "state": "CT",
+    "year": 2024,
+    "record": 15059567,
+    "file": "emissions-hourly-2024-ct.csv",
+    "md5": "95cc2f62f9db36d53ad34e8825bd6260",
+    "publisher_bytes": 92449797
+  },
+  {
+    "state": "RI",
+    "year": 2024,
+    "record": 15059567,
+    "file": "emissions-hourly-2024-ri.csv",
+    "md5": "f20f87d915ee6925502200804dfeee96",
+    "publisher_bytes": 23397138
+  }
+]

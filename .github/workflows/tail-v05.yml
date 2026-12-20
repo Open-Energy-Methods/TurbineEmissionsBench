@@ -1,0 +1,47 @@
+name: Verify v0.5 tail-aware transfer
+on:
+  push:
+    paths:
+      - tail_transfer.py
+      - deterministic_tree.py
+      - acquire_tail.py
+      - audit_tail.py
+      - verify_v05_replay.py
+      - tests/test_tail.py
+      - data/benchmarks/v05_tail_protocol.json
+      - data/benchmarks/v05_source_pins.json
+      - .github/workflows/tail-v05.yml
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt scipy==1.17.0
+      - run: python -m pytest -q tests/test_tail.py tests/test_transfer.py tests/test_external_benchmark.py
+      - run: python acquire_external.py
+      - run: python acquire_transfer.py
+      - run: python acquire_tail.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v05-fixed-ct-ri-source
+          path: |
+            data/external/emissions-hourly-2024-ct.csv
+            data/external/emissions-hourly-2024-ri.csv
+            data/external/tail_receipt.json
+          if-no-files-found: error
+      - run: python tail_transfer.py
+      - run: python audit_tail.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v05-tail-evidence
+          path: results/v0.5-tail/
+          if-no-files-found: error
