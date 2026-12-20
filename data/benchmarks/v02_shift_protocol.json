@@ -1,0 +1,18 @@
+{
+  "protocol": "TEB_v0.2_annual_recalibration_v1",
+  "source_sha256": "55fdb1acc25f05bd9c77aac285c424e9154ffb0dbf1bbadb56b69a1142231295",
+  "baseline_commit": "08fdd491e79d566d7f50b62e1a5f6978fceebf7c",
+  "development_year": 2013,
+  "retrospective_evaluation_years": [2014, 2015],
+  "labels": "all labels in years strictly before prediction year; no within-year timing assumptions",
+  "models": ["ridge", "hist_gradient_boosting"],
+  "quantile_bins": 10,
+  "feature_jsd_trigger": 0.1,
+  "residual_bias_iqr_trigger": 0.25,
+  "bias_cap_train_iqr": 1.0,
+  "affine_slope_limits": [0.5, 1.5],
+  "block_rows": [64, 128],
+  "block_draws": 200,
+  "seed": 551,
+  "evaluation_previously_seen": true
+}

@@ -1,0 +1,15 @@
+{
+  "protocol": "TEB_v0.2_annual_recalibration_v1",
+  "status": "pass",
+  "source_rows": 36733,
+  "prediction_rows": 637444,
+  "annual_slots": 88,
+  "pooled_slots": 30,
+  "calibration_records": 16,
+  "distribution_shift_rows": 60,
+  "v01_baseline_metrics_max_abs_difference": 4.992037286877249e-07,
+  "source_identity_verified": true,
+  "temporal_provenance_verified": true,
+  "all_metrics_recomputed": true,
+  "evaluation_not_new_holdout": true
+}

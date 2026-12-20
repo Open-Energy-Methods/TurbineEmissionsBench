@@ -1,0 +1,51 @@
+name: Verify annual shift and recalibration
+on:
+  push:
+    paths:
+      - shift_recalibration.py
+      - audit_shift_recalibration.py
+      - verify_shift_replay.py
+      - study.py
+      - requirements.txt
+      - download_data.py
+      - tests/test_shift_recalibration.py
+      - data/benchmarks/v02_shift_protocol.json
+      - data/source_manifest.json
+      - results/evidence-v0.2/**
+      - .github/workflows/shift-recalibration.yml
+  pull_request:
+    paths:
+      - shift_recalibration.py
+      - audit_shift_recalibration.py
+      - verify_shift_replay.py
+      - study.py
+      - requirements.txt
+      - download_data.py
+      - tests/test_shift_recalibration.py
+      - data/benchmarks/v02_shift_protocol.json
+      - data/source_manifest.json
+      - results/evidence-v0.2/**
+      - .github/workflows/shift-recalibration.yml
+  workflow_dispatch:
+jobs:
+  verify-shift:
+    runs-on: ubuntu-latest
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python download_data.py
+      - run: python -m pytest -q tests/test_shift_recalibration.py
+      - run: python shift_recalibration.py
+      - run: python audit_shift_recalibration.py
+      - run: python verify_shift_replay.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v02-shift-evidence
+          path: results/v0.2/
+          if-no-files-found: error
