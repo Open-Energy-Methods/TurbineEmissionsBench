@@ -1,0 +1,23 @@
+{
+  "protocol": "TEB-v0.4-bounded-selective-transfer-v1",
+  "target": "EPA reported NOx rate lb/MMBtu",
+  "development_state": "DE",
+  "training": "DE 2023 January-September",
+  "calibration": "DE 2023 October-December",
+  "reused_diagnostic": "DE 2024 temporal and leave-facility-out",
+  "new_holdout": "ME and NH 2024; no labels/features used to choose or fit models, bounds, calibration or thresholds",
+  "selection_reason": "Two other states with adjacent fixed 2024 archived files and combined nominal file size under 50 MB; selected before inspecting values, not representative sampling",
+  "sources": [
+    {"state":"ME","year":2024,"record":15059567,"file":"emissions-hourly-2024-me.csv","md5":"0f56f3934bfad9bd8b9f93fe449cfd7c"},
+    {"state":"NH","year":2024,"record":15059567,"file":"emissions-hourly-2024-nh.csv","md5":"1bc1fc8d68790d0c2113d7603e2fd1ff"}
+  ],
+  "point_models": ["mean","raw_hgb","bounded_ridge","bounded_hgb","partial_pool_ridge"],
+  "bounds": {"minimum":0.0,"upper_training_max_multiplier":1.25,"link_epsilon":0.001,"meaning":"empirical numerical guard, not physical or regulatory limit"},
+  "partial_pool": {"global_l2":10.0,"facility_l2":500.0,"unknown_facility_offset":0.0,"meaning":"penalized site effects; not full Bayesian model"},
+  "ood": {"features":"v0.3 three continuous log features; type-conditional robust scaling","neighbors":20,"iqr_floor":0.000001,"threshold_calibration_quantiles":[0.5,0.7,0.9,0.95],"primary_quantile":0.9,"threshold_based_on":"DE calibration features only","unseen_type":"reject"},
+  "intervals": {"nominal":0.9,"strategies":["pooled","worst_calibration_site"],"min_site_rows":100,"bounds":"lower truncated at zero; upper not clipped to empirical point cap"},
+  "policies":["all","marginal_support","knn50","knn70","knn90","knn95"],
+  "fallback":"For knn90 rejects, output bounded training mean as separate always-predict diagnostic; do not claim interval validity for rejects",
+  "metric_weighting":["row_weighted","equal_facility"],
+  "notes":"Fixed design before new-state labels inspected; Delaware results already seen, no deployment guarantee or physical upper limit"
+}

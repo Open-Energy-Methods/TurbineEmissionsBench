@@ -1,0 +1,26 @@
+name: Acquire v0.4 fixed state holdouts
+on:
+  push:
+    paths:
+      - acquire_transfer.py
+      - data/benchmarks/v04_transfer_protocol.json
+      - .github/workflows/transfer-acquisition.yml
+  workflow_dispatch:
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python acquire_transfer.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixed-epa-me-nh-2024
+          path: |
+            data/external/emissions-hourly-2024-me.csv
+            data/external/emissions-hourly-2024-nh.csv
+            data/external/transfer_receipt.json
+          if-no-files-found: error
