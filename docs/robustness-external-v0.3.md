@@ -67,3 +67,7 @@ python audit_external.py
 python verify_v03_replay.py
 ```
 [Compact evidence](../results/evidence-v0.3) records annual UCI and external tables. Complete group metrics, calibration rows and test predictions are generated, not committed, and the dedicated GitHub Actions workflow uploads them. CI compares compact tables to the local reference after independent retraining. The separate acquisition workflow uploads the exact public source archives; local acquisition may be blocked by network access, and the program rejects checksum deviations.
+
+### Hosted replay verified
+
+[Baseline CI](https://github.com/Open-Energy-Methods/TurbineEmissionsBench/actions/runs/50626026605) and [v0.3 CI](https://github.com/Open-Energy-Methods/TurbineEmissionsBench/actions/runs/50626026593) both succeeded for study commit `2d00b48d091d6ff720d4f64c02344509d9fae2f5`. The latter retrained models, passed all new tests and both audits, reproduced the compact reference tables, and uploaded the [complete artifact](https://github.com/Open-Energy-Methods/TurbineEmissionsBench/actions/runs/50626026593/artifacts/17366395818). The downloaded ZIP matched the published SHA-256, and all 15 result files were byte-identical to local audited outputs (including every test and calibration record). The [durable verification record](../results/evidence-v0.3/ci_verification.json) includes the artifact and each member hash. The artifact expires 20 March 2027; the source registries and replay pipeline remain in Git.
