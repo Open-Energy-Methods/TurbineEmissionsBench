@@ -1,0 +1,387 @@
+{
+  "study_commit": "175cc011625b8578582fd079db1c3689e9162d51",
+  "frozen_model_commit": "9fd165d72936a2b287345570f4d769ee2fb47ab4",
+  "first_hosted_run": 50627463910,
+  "second_hosted_run": 50627953174,
+  "baseline_run": 50627953201,
+  "primary_holdout_status": "pass strict numeric replay",
+  "secondary_de_bounded_hgb_status": "failed interval-score replay tolerance; no relaxation",
+  "artifact_id": 17366507951,
+  "artifact_sha256": "e09d99e514e7fcd2bb81605cfbfff5208a4830aed3e0201f86d514143a5a4029",
+  "artifact_expires": "2027-03-20T12:55:58Z",
+  "member_hashes": {
+    "audit.json": {
+      "sha256": "5c96ee61c984416eef403afc69cbb038405cfb045181b8200c730e7930b577ac",
+      "bytes": 782,
+      "byte_identical_to_local": true
+    },
+    "calibration_predictions.csv": {
+      "sha256": "74310e6fc55a7316690f17073ed7fbb666eda7058b7574f2096920d2775f8e68",
+      "bytes": 10841067,
+      "byte_identical_to_local": false
+    },
+    "fallback_metrics.csv": {
+      "sha256": "d63e8a4a937114cb4c67a7727b816618e2a3335e5899d98381fd874f18bd2051",
+      "bytes": 12320,
+      "byte_identical_to_local": false
+    },
+    "filter_counts.csv": {
+      "sha256": "faad75f46cf302dc22489136cc2ee1fa3a6a39aea2d37e5f75acff6e6504d61e",
+      "bytes": 1346,
+      "byte_identical_to_local": true
+    },
+    "folds.csv": {
+      "sha256": "225debc06cf7819f7b805c82caed2e870a79d871477ce602ee76169eb7e1c73e",
+      "bytes": 2247,
+      "byte_identical_to_local": false
+    },
+    "metrics.csv": {
+      "sha256": "80a39c98df8f043e9df579f3c37be60526a6a7fcfcaffa20a37b5f50e42d016f",
+      "bytes": 334523,
+      "byte_identical_to_local": false
+    },
+    "predictions.csv": {
+      "sha256": "1577e3be74f9afd1d565e3b56bde6f1509644d11fb8e21ad1e8de992eb73bb7c",
+      "bytes": 208935499,
+      "byte_identical_to_local": false
+    },
+    "replay_comparison.json": {
+      "sha256": "891fa78b047f8c98fe4b050468ed50af5b2a44d9c357a609a0643783549c643f",
+      "bytes": 6536,
+      "byte_identical_to_local": false
+    },
+    "run_manifest.json": {
+      "sha256": "6adde957be7f750bfeedfa738f6d95460b074f98e1cb590f0b12b93402e37103",
+      "bytes": 574,
+      "byte_identical_to_local": true
+    },
+    "site_effects.csv": {
+      "sha256": "efce5dca163b4759439e2aa7aa87aefd24da4f001802ae47cd9772e19fcfcfed",
+      "bytes": 1756,
+      "byte_identical_to_local": false
+    },
+    "site_macro_metrics.csv": {
+      "sha256": "8688969803d6b73018fae90cf41863b3d6a841f1443d590191d0c0992da0ed55",
+      "bytes": 22471,
+      "byte_identical_to_local": false
+    },
+    "site_radii.csv": {
+      "sha256": "e37663bcb0293c83e5b7ecd3fdc7f86389e1fa94238a4642f43849962320e9b4",
+      "bytes": 6254,
+      "byte_identical_to_local": false
+    },
+    "source_receipt.json": {
+      "sha256": "d16b0f192114c47a653148279b8b669c2e7e939ab3086a0b422eede037209aaa",
+      "bytes": 725,
+      "byte_identical_to_local": true
+    },
+    "unit_coverage.csv": {
+      "sha256": "19d5dd6912beef9b8c7582641b3b25d1ee1ab2ad1a3455471df677e5e3c92ea9",
+      "bytes": 1856,
+      "byte_identical_to_local": true
+    }
+  },
+  "row_level_comparison": {
+    "predictions.csv": {
+      "rows": 785050,
+      "new_state_rows": 424570,
+      "strict_differences": {
+        "predicted": {
+          "rows": 21798,
+          "max_abs_difference": 0.0008713183960879084,
+          "outside_reused_bounded_hgb": 0,
+          "new_state_rows": 0
+        },
+        "radius": {
+          "rows": 21798,
+          "max_abs_difference": 0.00031422042785989035,
+          "outside_reused_bounded_hgb": 0,
+          "new_state_rows": 0
+        },
+        "lower": {
+          "rows": 18,
+          "max_abs_difference": 0.0009913860632656951,
+          "outside_reused_bounded_hgb": 0,
+          "new_state_rows": 0
+        },
+        "upper": {
+          "rows": 21798,
+          "max_abs_difference": 0.0011855388239477987,
+          "outside_reused_bounded_hgb": 0,
+          "new_state_rows": 0
+        }
+      },
+      "non_diagnostic_strict_failures": {},
+      "all_discrete_keys_and_decisions_exact": true
+    },
+    "calibration_predictions.csv": {
+      "rows": 79890,
+      "new_state_rows": 13315,
+      "strict_differences": {
+        "predicted": {
+          "rows": 1191,
+          "max_abs_difference": 0.003194144333908744,
+          "outside_reused_bounded_hgb": 0,
+          "new_state_rows": 0
+        }
+      },
+      "non_diagnostic_strict_failures": {},
+      "all_discrete_keys_and_decisions_exact": true
+    }
+  },
+  "all_new_state_metric_rows_verified": 540,
+  "hosted_audit": {
+    "status": "pass",
+    "source_de_eligible_rows": 35727,
+    "source_new_eligible_rows": 42457,
+    "new_state_rows": {
+      "ME": 27862,
+      "NH": 14595
+    },
+    "new_state_facilities": 5,
+    "new_state_units": 9,
+    "prediction_rows": 785050,
+    "calibration_rows": 79890,
+    "new_state_prediction_rows": 424570,
+    "folds": 7,
+    "model_interval_slots": 70,
+    "metric_rows": 1620,
+    "bounded_prediction_rows": 471030,
+    "bound_violations": 0,
+    "max_bounded_prediction": 0.508748258117724,
+    "source_checksums_verified": true,
+    "training_calibration_state_and_site_disjointness_verified": true,
+    "predictions_refit_verified": true,
+    "ood_scores_and_policy_masks_recomputed": true,
+    "intervals_and_metrics_recomputed": true,
+    "new_state_labels_used_for_training_or_calibration": false
+  },
+  "hosted_replay_comparison": {
+    "status": "fail",
+    "new_state_strict_replay": false,
+    "all_except_reused_bounded_hgb_strict": null,
+    "diagnostic_tolerances": {
+      "rmse": 0.0005,
+      "mae": 0.0005,
+      "bias": 0.0005,
+      "mean_width": 0.0005,
+      "radius": 0.0005,
+      "mean_site_rmse": 0.0005,
+      "coverage": 0.005,
+      "mean_site_coverage": 0.005,
+      "worst_site_coverage": 0.005,
+      "interval_score": 0.002,
+      "max_prediction": 0.002
+    },
+    "false_reassurance_count_tolerance": "max(1, ceil(0.01*high_tail_n)); only reused bounded HGB",
+    "tables": [
+      {
+        "file": "all_state_metrics.csv",
+        "rows": 420,
+        "strict_match": false,
+        "deviations": [
+          {
+            "column": "rmse",
+            "changed_rows": 24,
+            "max_absolute_difference": 9.959019877499309e-06,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 24,
+            "failed_rows": 0
+          },
+          {
+            "column": "mae",
+            "changed_rows": 24,
+            "max_absolute_difference": 1.165697823459974e-05,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 24,
+            "failed_rows": 0
+          },
+          {
+            "column": "bias",
+            "changed_rows": 24,
+            "max_absolute_difference": 1.1271548778101284e-05,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 24,
+            "failed_rows": 0
+          },
+          {
+            "column": "coverage",
+            "changed_rows": 4,
+            "max_absolute_difference": 0.00019672131147535632,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 4,
+            "failed_rows": 0
+          },
+          {
+            "column": "mean_width",
+            "changed_rows": 24,
+            "max_absolute_difference": 0.0002899686814418004,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 24,
+            "failed_rows": 0
+          },
+          {
+            "column": "interval_score",
+            "changed_rows": 24,
+            "max_absolute_difference": 0.002987657096671259,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 14,
+            "failed_rows": 10
+          }
+        ]
+      },
+      {
+        "file": "facility_primary_metrics.csv",
+        "rows": 300,
+        "strict_match": false,
+        "deviations": [
+          {
+            "column": "rmse",
+            "changed_rows": 4,
+            "max_absolute_difference": 1.0083947303202168e-05,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 4,
+            "failed_rows": 0
+          },
+          {
+            "column": "mae",
+            "changed_rows": 4,
+            "max_absolute_difference": 1.5587560898006059e-06,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 4,
+            "failed_rows": 0
+          },
+          {
+            "column": "bias",
+            "changed_rows": 4,
+            "max_absolute_difference": 9.129631917396963e-06,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 4,
+            "failed_rows": 0
+          },
+          {
+            "column": "coverage",
+            "changed_rows": 1,
+            "max_absolute_difference": 0.0002752546105146969,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 1,
+            "failed_rows": 0
+          },
+          {
+            "column": "mean_width",
+            "changed_rows": 4,
+            "max_absolute_difference": 0.0003100943459379002,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 4,
+            "failed_rows": 0
+          },
+          {
+            "column": "interval_score",
+            "changed_rows": 4,
+            "max_absolute_difference": 0.0035327537233168504,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 2,
+            "failed_rows": 2
+          }
+        ]
+      },
+      {
+        "file": "folds.csv",
+        "rows": 7,
+        "strict_match": true,
+        "deviations": []
+      },
+      {
+        "file": "site_effects.csv",
+        "rows": 30,
+        "strict_match": true,
+        "deviations": []
+      },
+      {
+        "file": "site_radii.csv",
+        "rows": 90,
+        "strict_match": false,
+        "deviations": [
+          {
+            "column": "radius",
+            "changed_rows": 2,
+            "max_absolute_difference": 0.00012006766717779886,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 2,
+            "failed_rows": 0
+          }
+        ]
+      },
+      {
+        "file": "site_macro_metrics.csv",
+        "rows": 180,
+        "strict_match": false,
+        "deviations": [
+          {
+            "column": "mean_site_rmse",
+            "changed_rows": 12,
+            "max_absolute_difference": 3.523995943298386e-06,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 12,
+            "failed_rows": 0
+          },
+          {
+            "column": "mean_site_coverage",
+            "changed_rows": 2,
+            "max_absolute_difference": 5.522319374140494e-05,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 2,
+            "failed_rows": 0
+          },
+          {
+            "column": "worst_site_coverage",
+            "changed_rows": 2,
+            "max_absolute_difference": 0.00027611596870685817,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 2,
+            "failed_rows": 0
+          }
+        ]
+      },
+      {
+        "file": "filter_counts.csv",
+        "rows": 32,
+        "strict_match": true,
+        "deviations": []
+      },
+      {
+        "file": "unit_coverage.csv",
+        "rows": 33,
+        "strict_match": true,
+        "deviations": []
+      },
+      {
+        "file": "fallback_metrics.csv",
+        "rows": 110,
+        "strict_match": false,
+        "deviations": [
+          {
+            "column": "rmse",
+            "changed_rows": 3,
+            "max_absolute_difference": 3.4280485378054837e-06,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 3,
+            "failed_rows": 0
+          },
+          {
+            "column": "mae",
+            "changed_rows": 3,
+            "max_absolute_difference": 3.221189230975807e-07,
+            "allowed_scope": "de_unseen_facility/bounded_hgb",
+            "allowed_rows": 3,
+            "failed_rows": 0
+          }
+        ]
+      }
+    ],
+    "violations": [
+      "all_state_metrics.csv/interval_score: 10 differences outside diagnostic tolerance",
+      "facility_primary_metrics.csv/interval_score: 2 differences outside diagnostic tolerance"
+    ]
+  }
+}
