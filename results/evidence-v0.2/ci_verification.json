@@ -1,0 +1,71 @@
+{
+  "study_commit": "569977166570a8cd8358c6276d1f2d18aa31008c",
+  "shift_workflow_run": 50624517107,
+  "shift_workflow_job": 156209361277,
+  "baseline_workflow_run": 50624517134,
+  "workflow_conclusions": {
+    "shift": "success",
+    "baseline": "success"
+  },
+  "artifact_id": 17364549874,
+  "artifact_sha256": "943394fc2db0f27da3dbd066d9903b40198166a5c31daf9239e64135bce0ea59",
+  "artifact_bytes": 9796346,
+  "artifact_expiry": "2027-03-20T12:22:08Z",
+  "members": {
+    "annual_metrics.csv": {
+      "bytes": 20949,
+      "sha256": "a54d0b4d9b78b9d111035a789a6d2bf9d097967fde807ca00894c258061edb92",
+      "byte_identical_to_local": true
+    },
+    "audit.json": {
+      "bytes": 448,
+      "sha256": "4f76d7c0949d644e2ce1ce7cd88e467711f85b1afbae91e595b6f55cb19642de",
+      "byte_identical_to_local": true
+    },
+    "calibration_parameters.csv": {
+      "bytes": 3797,
+      "sha256": "d52033ee95774f2bb8d6f9c2b4ce21f751c7fb6e4b28d098171e03dad1c23dac",
+      "byte_identical_to_local": true
+    },
+    "distribution_shift.csv": {
+      "bytes": 11599,
+      "sha256": "4f667c9b6b24f22b22e93e37a0aabf7afa269ae8ec85fcd1d5ce3be6d2bebede",
+      "byte_identical_to_local": true
+    },
+    "paired_row_block_sensitivity.csv": {
+      "bytes": 4414,
+      "sha256": "73efc63e7d538467daf34268c791956573f42dc42f61c677ba4575a395e5cd95",
+      "byte_identical_to_local": true
+    },
+    "pooled_metrics.csv": {
+      "bytes": 6804,
+      "sha256": "45025ac024293157b9e02e98189f5f3b15b49204bb5af7d435d26f8c12b12a9e",
+      "byte_identical_to_local": true
+    },
+    "predictions.csv": {
+      "bytes": 58548498,
+      "sha256": "0bab82404b76beb142f29d09e46a81d8241f17f8a4725cdaf6814dd14a7be957",
+      "byte_identical_to_local": true
+    },
+    "run_manifest.json": {
+      "bytes": 948,
+      "sha256": "bed02738ef6abf51de2d30d84db45bf9b5094afdec3d01585b022ca9512a92d6",
+      "byte_identical_to_local": true
+    }
+  },
+  "downloaded_artifact_audit": {
+    "protocol": "TEB_v0.2_annual_recalibration_v1",
+    "status": "pass",
+    "source_rows": 36733,
+    "prediction_rows": 637444,
+    "annual_slots": 88,
+    "pooled_slots": 30,
+    "calibration_records": 16,
+    "distribution_shift_rows": 60,
+    "v01_baseline_metrics_max_abs_difference": 4.992037286877249e-07,
+    "source_identity_verified": true,
+    "temporal_provenance_verified": true,
+    "all_metrics_recomputed": true,
+    "evaluation_not_new_holdout": true
+  }
+}
