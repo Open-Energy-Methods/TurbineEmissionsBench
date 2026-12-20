@@ -1,0 +1,22 @@
+[
+  {
+    "state": "ME",
+    "year": 2024,
+    "record": 15059567,
+    "file": "emissions-hourly-2024-me.csv",
+    "md5": "0f56f3934bfad9bd8b9f93fe449cfd7c",
+    "url": "https://zenodo.org/records/15059567/files/emissions-hourly-2024-me.csv?download=1",
+    "bytes": 15453587,
+    "sha256": "1dd854cd06a036e31f97967eba276cc4be70d3c95cbf75d6826427152f143a11"
+  },
+  {
+    "state": "NH",
+    "year": 2024,
+    "record": 15059567,
+    "file": "emissions-hourly-2024-nh.csv",
+    "md5": "1bc1fc8d68790d0c2113d7603e2fd1ff",
+    "url": "https://zenodo.org/records/15059567/files/emissions-hourly-2024-nh.csv?download=1",
+    "bytes": 26571292,
+    "sha256": "80de613f1eedc82a30b6ac502989744fbc165b1c46b2ee9d504b588688b2d33a"
+  }
+]

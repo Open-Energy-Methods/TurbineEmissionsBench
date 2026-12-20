@@ -1,0 +1,34 @@
+state,year,facility,facility_name,unit,unit_type,rows
+DE,2023,10030,Energy Center Dover LLC,2,Combined cycle,1309
+DE,2023,10030,Energy Center Dover LLC,3,Combustion turbine,598
+DE,2023,57349,Garrison Energy Center,1,Combined cycle,3619
+DE,2023,7153,Hay Road,**3,Combined cycle,1911
+DE,2023,7153,Hay Road,1,Combined cycle,669
+DE,2023,7153,Hay Road,2,Combined cycle,2067
+DE,2023,7153,Hay Road,5,Combined cycle,2593
+DE,2023,7153,Hay Road,6,Combined cycle,2293
+DE,2023,7153,Hay Road,7,Combined cycle,2268
+DE,2023,7318,Van Sant,**11,Combustion turbine,13
+DE,2023,7962,Warren F. Sam Beasley Pwr Station,1,Combustion turbine,139
+DE,2023,7962,Warren F. Sam Beasley Pwr Station,2,Combustion turbine,224
+DE,2024,10030,Energy Center Dover LLC,2,Combined cycle,1451
+DE,2024,10030,Energy Center Dover LLC,3,Combustion turbine,783
+DE,2024,57349,Garrison Energy Center,1,Combined cycle,3500
+DE,2024,7153,Hay Road,**3,Combined cycle,2421
+DE,2024,7153,Hay Road,1,Combined cycle,1424
+DE,2024,7153,Hay Road,2,Combined cycle,2251
+DE,2024,7153,Hay Road,5,Combined cycle,762
+DE,2024,7153,Hay Road,6,Combined cycle,1999
+DE,2024,7153,Hay Road,7,Combined cycle,2042
+DE,2024,7318,Van Sant,**11,Combustion turbine,30
+DE,2024,7962,Warren F. Sam Beasley Pwr Station,1,Combustion turbine,603
+DE,2024,7962,Warren F. Sam Beasley Pwr Station,2,Combustion turbine,758
+ME,2024,55068,Maine Independence Station,1,Combined cycle,6447
+ME,2024,55068,Maine Independence Station,2,Combined cycle,6291
+ME,2024,55100,Rumford Power,1,Combined cycle,3022
+ME,2024,55294,Westbrook Energy Center,1,Combined cycle,6526
+ME,2024,55294,Westbrook Energy Center,2,Combined cycle,5576
+NH,2024,55170,Granite Ridge Energy,0001,Combined cycle,4216
+NH,2024,55170,Granite Ridge Energy,0002,Combined cycle,5607
+NH,2024,55661,Newington Energy,1,Combined cycle,2324
+NH,2024,55661,Newington Energy,2,Combined cycle,2448

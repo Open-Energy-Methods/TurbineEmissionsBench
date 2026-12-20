@@ -1,0 +1,21 @@
+{
+  "protocol": "TEB-v0.4-bounded-selective-transfer-v1",
+  "protocol_sha256": "143b6c3cd3cd7638a3808cc327d0526e217cb9cae53d67f29154cec5977cac92",
+  "script_sha256": "c2cdd90505be5eb9dc51b3d91c81d70a927c815de1115aa074fa4f379973e31e",
+  "development_only": false,
+  "source_de_rows": 35727,
+  "source_new_rows": 42457,
+  "prediction_rows": 785050,
+  "calibration_rows": 79890,
+  "models": [
+    "mean",
+    "raw_hgb",
+    "bounded_ridge",
+    "bounded_hgb",
+    "partial_pool_ridge"
+  ],
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0"
+}

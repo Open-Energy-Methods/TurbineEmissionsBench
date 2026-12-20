@@ -1,0 +1,42 @@
+name: Verify v0.4 bounded multi-state transfer
+on:
+  push:
+    paths:
+      - transfer.py
+      - audit_transfer.py
+      - verify_v04_replay.py
+      - external_benchmark.py
+      - acquire_external.py
+      - acquire_transfer.py
+      - study.py
+      - uncertainty.py
+      - requirements.txt
+      - data/benchmarks/v04_transfer_protocol.json
+      - tests/test_transfer.py
+      - results/evidence-v0.4/**
+      - .github/workflows/transfer-v04.yml
+  workflow_dispatch:
+jobs:
+  verify-v04:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt scipy==1.17.0
+      - run: python acquire_external.py
+      - run: python acquire_transfer.py
+      - run: python -m pytest -q tests/test_transfer.py tests/test_external_benchmark.py
+      - run: python transfer.py
+      - run: python audit_transfer.py
+      - run: python verify_v04_replay.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v04-transfer-evidence
+          path: results/v0.4-transfer/
+          if-no-files-found: error

@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "source_de_eligible_rows": 35727,
+  "source_new_eligible_rows": 42457,
+  "new_state_rows": {
+    "ME": 27862,
+    "NH": 14595
+  },
+  "new_state_facilities": 5,
+  "new_state_units": 9,
+  "prediction_rows": 785050,
+  "calibration_rows": 79890,
+  "new_state_prediction_rows": 424570,
+  "folds": 7,
+  "model_interval_slots": 70,
+  "metric_rows": 1620,
+  "bounded_prediction_rows": 471030,
+  "bound_violations": 0,
+  "max_bounded_prediction": 0.508748258117724,
+  "source_checksums_verified": true,
+  "training_calibration_state_and_site_disjointness_verified": true,
+  "predictions_refit_verified": true,
+  "ood_scores_and_policy_masks_recomputed": true,
+  "intervals_and_metrics_recomputed": true,
+  "new_state_labels_used_for_training_or_calibration": false
+}
