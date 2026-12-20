@@ -1,0 +1,14 @@
+{
+  "protocol": "TEB-v0.3-chronological-uncertainty-v1",
+  "protocol_sha256": "e182a1b73b96b0a8f56e40bd298b904742df2daf9a0d58bc0a1e2f3c9a774234",
+  "original_zip_sha256": "55fdb1acc25f05bd9c77aac285c424e9154ffb0dbf1bbadb56b69a1142231295",
+  "source_n": 36733,
+  "prediction_n": 1561968,
+  "calibration_n": 131628,
+  "evaluation_previously_seen": true,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "script_sha256": "1cac823297a63b5513e6240f08e2a8b671b351e0d52a52fbc60e0643d834f192"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "raw_source_rows": 368472,
+  "eligible_rows": 35727,
+  "train_cal_2023_rows": 17703,
+  "evaluation_2024_rows": 18024,
+  "facilities": 5,
+  "evaluation_units": 12,
+  "folds": 6,
+  "prediction_rows": 180240,
+  "calibration_rows": 66575,
+  "model_fold_slots": 30,
+  "metric_rows": 100,
+  "source_checksums_verified": true,
+  "site_and_temporal_split_verified": true,
+  "all_metrics_and_radii_recomputed": true,
+  "target": "reported NOx rate lb/MMBtu; not UCI transfer"
+}

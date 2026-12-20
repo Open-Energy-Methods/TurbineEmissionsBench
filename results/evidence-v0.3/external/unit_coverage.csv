@@ -1,0 +1,25 @@
+year,facility,facility_name,unit,unit_type,rows
+2023,10030,Energy Center Dover LLC,2,Combined cycle,1309
+2023,10030,Energy Center Dover LLC,3,Combustion turbine,598
+2023,57349,Garrison Energy Center,1,Combined cycle,3619
+2023,7153,Hay Road,**3,Combined cycle,1911
+2023,7153,Hay Road,1,Combined cycle,669
+2023,7153,Hay Road,2,Combined cycle,2067
+2023,7153,Hay Road,5,Combined cycle,2593
+2023,7153,Hay Road,6,Combined cycle,2293
+2023,7153,Hay Road,7,Combined cycle,2268
+2023,7318,Van Sant,**11,Combustion turbine,13
+2023,7962,Warren F. Sam Beasley Pwr Station,1,Combustion turbine,139
+2023,7962,Warren F. Sam Beasley Pwr Station,2,Combustion turbine,224
+2024,10030,Energy Center Dover LLC,2,Combined cycle,1451
+2024,10030,Energy Center Dover LLC,3,Combustion turbine,783
+2024,57349,Garrison Energy Center,1,Combined cycle,3500
+2024,7153,Hay Road,**3,Combined cycle,2421
+2024,7153,Hay Road,1,Combined cycle,1424
+2024,7153,Hay Road,2,Combined cycle,2251
+2024,7153,Hay Road,5,Combined cycle,762
+2024,7153,Hay Road,6,Combined cycle,1999
+2024,7153,Hay Road,7,Combined cycle,2042
+2024,7318,Van Sant,**11,Combustion turbine,30
+2024,7962,Warren F. Sam Beasley Pwr Station,1,Combustion turbine,603
+2024,7962,Warren F. Sam Beasley Pwr Station,2,Combustion turbine,758

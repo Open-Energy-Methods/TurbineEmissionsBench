@@ -1,0 +1,47 @@
+name: Verify v0.3 external challenge and uncertainty
+on:
+  push:
+    paths:
+      - uncertainty.py
+      - audit_uncertainty.py
+      - external_benchmark.py
+      - audit_external.py
+      - acquire_external.py
+      - verify_v03_replay.py
+      - study.py
+      - shift_recalibration.py
+      - requirements.txt
+      - data/benchmarks/v03*.json
+      - tests/test_uncertainty.py
+      - tests/test_external_benchmark.py
+      - results/evidence-v0.3/**
+      - .github/workflows/robustness-external-v03.yml
+  workflow_dispatch:
+jobs:
+  verify-v03:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python download_data.py
+      - run: python acquire_external.py
+      - run: python -m pytest -q tests/test_uncertainty.py tests/test_external_benchmark.py
+      - run: python uncertainty.py
+      - run: python audit_uncertainty.py
+      - run: python external_benchmark.py
+      - run: python audit_external.py
+      - run: python verify_v03_replay.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v03-robustness-evidence
+          path: |
+            results/v0.3-uncertainty/
+            results/v0.3-external/
+          if-no-files-found: error

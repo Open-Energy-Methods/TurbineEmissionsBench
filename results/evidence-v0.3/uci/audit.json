@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "source_rows": 36733,
+  "prediction_rows": 1561968,
+  "calibration_rows": 131628,
+  "interval_slots": 216,
+  "metric_rows": 1008,
+  "source_keys_and_observations_verified": true,
+  "calibration_and_prediction_years_verified": true,
+  "all_radii_and_bounds_recomputed": true,
+  "all_interval_metrics_recomputed": true,
+  "independent_holdout": false
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "year": 2023,
+    "record": 15059521,
+    "file": "emissions-hourly-2023-de.csv",
+    "md5": "03dcb662dcb05e6cbbb228141c0d0a3b",
+    "url": "https://zenodo.org/records/15059521/files/emissions-hourly-2023-de.csv?download=1",
+    "bytes": 37221089,
+    "sha256": "ccfcd2990c4b8754a1599bd8499a352133fdc4a5d456cbb5ac030d40a4252662"
+  },
+  {
+    "year": 2024,
+    "record": 15059567,
+    "file": "emissions-hourly-2024-de.csv",
+    "md5": "fc52f0a2106a7991093c19e51ab8cfea",
+    "url": "https://zenodo.org/records/15059567/files/emissions-hourly-2024-de.csv?download=1",
+    "bytes": 37538294,
+    "sha256": "fe87e22f96cdb452641b6c80874da6f2b54c90809ee8d908f0527b19b25ac7b4"
+  }
+]

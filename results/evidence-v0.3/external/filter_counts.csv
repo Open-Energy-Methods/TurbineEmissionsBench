@@ -1,0 +1,17 @@
+year,stage,n
+2023,all_source_rows,184008
+2023,primary_pipeline_natural_gas,122640
+2023,reported_turbine_or_combined_cycle,105120
+2023,full_hour,19775
+2023,explicit_measured_NOx_rate,19281
+2023,explicit_measured_heat_input,19276
+2023,no_reported_associated_stack,19276
+2023,finite_positive_load_heat_nonnegative_rate,17703
+2024,all_source_rows,184464
+2024,primary_pipeline_natural_gas,122976
+2024,reported_turbine_or_combined_cycle,105408
+2024,full_hour,19839
+2024,explicit_measured_NOx_rate,19299
+2024,explicit_measured_heat_input,19253
+2024,no_reported_associated_stack,19253
+2024,finite_positive_load_heat_nonnegative_rate,18024
