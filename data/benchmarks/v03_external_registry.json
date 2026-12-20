@@ -1,0 +1,14 @@
+{
+  "scope": "Independent reported NOx-rate challenge, not UCI concentration transfer",
+  "state": "DE",
+  "selection_reason": "Two fixed consecutive years, manageable archived file sizes, selected before inspecting values",
+  "sources": [
+    {"year": 2023, "record": 15059521, "file": "emissions-hourly-2023-de.csv", "md5": "03dcb662dcb05e6cbbb228141c0d0a3b"},
+    {"year": 2024, "record": 15059567, "file": "emissions-hourly-2024-de.csv", "md5": "fc52f0a2106a7991093c19e51ab8cfea"}
+  ],
+  "target": "Source-reported NOx Rate (lbs/mmBtu)",
+  "eligibility": "Explicit natural-gas primary fuel, explicit combustion turbine or combined cycle combustion turbine unit type, full-hour operation, nonmissing positive heat input and gross load, nonnegative NOx rate; report monitoring indicator strata and exclude substitute values where explicitly identified; reject ambiguous schema",
+  "train_year": 2023,
+  "test_year": 2024,
+  "cross_facility": "Leave each eligible facility entirely out of 2023 training; evaluate that facility in 2024; no facility identifiers as predictors"
+}

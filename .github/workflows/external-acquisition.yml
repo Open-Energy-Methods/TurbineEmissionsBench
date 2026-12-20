@@ -1,0 +1,25 @@
+name: Acquire fixed external emissions evidence
+on:
+  push:
+    paths:
+      - acquire_external.py
+      - data/benchmarks/v03_external_registry.json
+      - .github/workflows/external-acquisition.yml
+  workflow_dispatch:
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python acquire_external.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixed-epa-de-2023-2024
+          path: |
+            data/external/*.csv
+            data/external/source_receipt.json
+          if-no-files-found: error
