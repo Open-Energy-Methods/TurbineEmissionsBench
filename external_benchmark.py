@@ -16,10 +16,10 @@ SCALE=.01
 MIN_CAL=100
 REQUIRED=['State','Facility ID','Facility Name','Unit ID','Associated Stacks','Date','Hour','Operating Time','Gross Load (MW)','Heat Input (mmBtu)','Heat Input Measure Indicator','NOx Rate (lbs/mmBtu)','NOx Rate Measure Indicator','Primary Fuel Type','Secondary Fuel Type','Unit Type']
 
-def eligible(raw,year):
+def eligible(raw,year,state='DE'):
     if not set(REQUIRED)<=set(raw):raise ValueError('Unrecognized EPA schema')
     d=raw[REQUIRED].copy()
-    if not (d.State=='DE').all():raise ValueError('State mismatch')
+    if not (d.State==state).all():raise ValueError('State mismatch')
     d['date']=pd.to_datetime(d.Date,format='%Y-%m-%d',errors='raise')
     if not (d.date.dt.year==year).all() or not d.Hour.between(0,23).all() or not np.equal(d.Hour,d.Hour.astype(int)).all():raise ValueError('Year/hour mismatch')
     # Preserve IDs as strings, including published ** prefixes.
