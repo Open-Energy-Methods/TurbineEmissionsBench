@@ -1,0 +1,16 @@
+{
+  "protocol": "TEB-v0.5-tail-transfer-v1",
+  "protocol_sha256": "a6f4665a61aaecf576740de9fbe4692c86cf8ee152e51aad19fec8e1448ed701",
+  "development_only": false,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "new_state_rows": 143666,
+  "new_state_facilities": 16,
+  "prediction_rows": 1999539,
+  "calibration_rows": 55923,
+  "state_counts": {
+    "CT": 95491,
+    "RI": 48175
+  }
+}

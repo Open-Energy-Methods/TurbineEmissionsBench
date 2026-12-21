@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "prediction_rows": 1999539,
+  "calibration_rows": 55923,
+  "new_prediction_rows": 1292994,
+  "exact_tree_folds": 8,
+  "metric_rows": 369,
+  "research_gate_counts": {
+    "de_temporal": {
+      "fail": 3,
+      "insufficient": 0,
+      "pass": 3
+    },
+    "de_unseen_facility": {
+      "fail": 6,
+      "insufficient": 0,
+      "pass": 0
+    },
+    "new_ct_ri": {
+      "fail": 3,
+      "insufficient": 0,
+      "pass": 3
+    },
+    "reused_me_nh": {
+      "fail": 2,
+      "insufficient": 1,
+      "pass": 3
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "status": "pass",
+  "strict_numeric_rtol": 1e-08,
+  "strict_numeric_atol": 1e-10,
+  "integer_tree_points_exact": true,
+  "all_keys_and_decisions_exact": true,
+  "rows": {
+    "predictions.csv": 1999539,
+    "calibration_predictions.csv": 55923,
+    "metrics.csv": 369,
+    "gates.csv": 24,
+    "folds.csv": 8,
+    "exact_tree_checks.csv": 8,
+    "filter_counts.csv": 48
+  },
+  "workflow_run": 50685425368,
+  "baseline_run": 50685425379,
+  "model_commit": "897e07888f94a490b58c038689389be34af1f1f1",
+  "protocol_commit": "36adc532160e87003e80e3e339a3ca18c6295884",
+  "metadata_artifact_id": 17389509320,
+  "source_artifact_id": 17389004991,
+  "source_artifact_sha256": "fa7274e1a3bb59367a4c288c62a9b9fd5006453ed6312ab593eae59f12929620",
+  "result_artifact_id": 17389924254,
+  "result_artifact_sha256": "883aa857fc030447379f7b89d6b9ea15a64fb9e5674a26f26b8dde8a848d7d54",
+  "historical_v04_gate": "unchanged failed",
+  "result_artifact_members": {
+    "metrics.csv": {
+      "sha256": "5a7620c39865d15078d0d1b857abc823ce10401fb5c2a4a9d2edf5e19c86b98f",
+      "bytes": 112854
+    },
+    "audit.json": {
+      "sha256": "642dd753a80f6f0103e02fbc7da5db547e37b6271ecb37dccbffc90ba0ac9808",
+      "bytes": 545
+    },
+    "filter_counts.csv": {
+      "sha256": "1f7997858eca35e4b3e8cb3381bc7bbd2cf8ac15f98d0f2be80cb48eba242e1b",
+      "bytes": 2009
+    },
+    "gates.csv": {
+      "sha256": "f2081cc3f19a33f82774da03412853cabb249057504f7fc7ee9e255086d4fc8b",
+      "bytes": 1721
+    },
+    "calibration_predictions.csv": {
+      "sha256": "1c2427e0016953a7bf3902443d3d55479a6a3d0facf730d63d3d59bc76e964dc",
+      "bytes": 7963374
+    },
+    "folds.csv": {
+      "sha256": "5f5f06bebd384b13a39d06f1c2d2a245fe024d2d03e544dd93480ee7e4e13e2d",
+      "bytes": 2182
+    },
+    "exact_tree_checks.csv": {
+      "sha256": "ab89ec3b71a29985287149411feafbaea641ac37be0f87640ea0c257f662b067",
+      "bytes": 887
+    },
+    "predictions.csv": {
+      "sha256": "e33110e146be8d55c531fa29be9e1e3dd41edb5c0baaac22f197a4e9bdf54d82",
+      "bytes": 500375843
+    },
+    "manifest.json": {
+      "sha256": "739467cc452801d3c8fb022273d7f4aa14520dcbbba3d52cf0de9a4a20251edd",
+      "bytes": 404
+    },
+    "source_receipt.json": {
+      "sha256": "523cd5e891f404711e98b6fdad713e001b3eb044659dbba5343ba2e645ed3aea",
+      "bytes": 2315
+    }
+  }
+}
