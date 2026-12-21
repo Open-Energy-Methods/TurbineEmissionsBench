@@ -1,0 +1,20 @@
+{
+  "protocol":"TEB-v0.8-high-event-coverage-v1",
+  "scope":"Retrospective diagnosis on v0.7 reused prior states and Massachusetts; no untouched validation or model selection.",
+  "frozen_reference_commit":"4ae18f5b277168900fbf30e22ca1ce46d5a1237f",
+  "reference_run":50893857337,
+  "reference_artifact":17477513550,
+  "reference_policy":"tail_hierarchical",
+  "fit":"unchanged v0.7 DE 2023 Jan-Sep and ME/NH/CT/RI 2024 Jan-Mar",
+  "calibrate":"unchanged v0.7 May-Jun prior-state rows only",
+  "test":"exact v0.7 Jul-Dec reused_prior_states and untouched_new_states keys (both previously examined in v0.8)",
+  "p90":0.074,
+  "primary":"high_support90",
+  "policies":["v07_reference","high_support90","high_support95","score_only_diagnostic"],
+  "high_support":"within reported unit type, robust median/IQR scaling from all historical fit rows, 20th nearest high-label fit neighbor; require >=20 high training rows and >=30 high May-Jun calibration rows per type; threshold high-calibration distance q90 or q95 using higher order statistic",
+  "alert_rule":"preserve every existing v0.7 decision; for reference abstentions only, promote to alert if type high calibration qualified, frozen rare-event score >= frozen alert cutoff, and new high-domain distance <= declared cutoff. Score-only diagnostic omits high-neighbor support but retains type qualification. Never convert abstention to low-risk, never remove alert, no point-interval change.",
+  "diagnostics":"general support distance/cut; high support distance/cut; type eligibility; full historical feature 1%-99% marginal envelope and high-history envelope; separate general OOD vs type calibration failure vs score below threshold; label-dependent descriptions computed after inference only",
+  "old_gates":"all six v0.7 criteria unchanged (including frozen point interval coverage)",
+  "new_gates":{"min_high_n":30,"min_high_retention":0.75,"min_all_high_alert_recall":0.70,"min_alert_precision":0.10},
+  "qualification":"All nine gates simultaneously; score-only diagnostic never qualifies. No facility guarantee, causal or compliance claim. Thresholds are experiment design judgments."
+}
