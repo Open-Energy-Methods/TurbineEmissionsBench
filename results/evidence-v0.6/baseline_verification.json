@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "rows": 105637,
+  "source_keys_exact": true,
+  "labels_exact": true,
+  "global_prediction_rtol": 1e-08,
+  "global_prediction_atol": 1e-10,
+  "max_prediction_delta": 0.0
+}
