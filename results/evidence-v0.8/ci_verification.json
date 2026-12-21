@@ -1,0 +1,91 @@
+{
+  "status": "pass",
+  "hosted_commit": "76501a1d8b1b6a9c115a28da7fb844b4ff31c66f",
+  "workflow_run": 50899090549,
+  "job": 157114628458,
+  "tests_passed": 76,
+  "artifact_id": 17479954279,
+  "artifact_sha256": "4f289bcb6a2b68b4e8b16463a0b5e32fbf77a2cc4c596300e48eace595d902d3",
+  "artifact_expires": "2027-03-21T21:06:22Z",
+  "result_artifact_members": {
+    "audit.json": {
+      "bytes": 312,
+      "sha256": "8653779eced7c25468176e0e565befef5c341616f767dff3371da687cd68d8ec"
+    },
+    "diagnostics.csv": {
+      "bytes": 7429,
+      "sha256": "cebf01004471b00e30549c3cbb204d863932cad24cbc2f3a621985817c94f401"
+    },
+    "decisions.csv": {
+      "bytes": 55425150,
+      "sha256": "bbf461d60291175915c7c0c3bc743a9e56595d651abcaf16ec4b6c26c1f07a1c"
+    },
+    "feature_envelopes.csv": {
+      "bytes": 779,
+      "sha256": "6f57868a40ba52eae33e00560a75254f5e97e8a6f3056b9d1d32cc967746b727"
+    },
+    "gates.csv": {
+      "bytes": 7144,
+      "sha256": "f844d6031a87d19ad35fc0f616599f339fba8a8000efcd3372aaa29cb1a5e9a3"
+    },
+    "manifest.json": {
+      "bytes": 4129,
+      "sha256": "2c4a08d356f16332fd4fcfccbb21e17413782d67603acaa9f926fd29c0acc0dc"
+    },
+    "high_support_cuts.csv": {
+      "bytes": 170,
+      "sha256": "68f03443ca1265d4320d697f31e64fceccacc68173a7684f57deceea03f09c5c"
+    },
+    "metrics.csv": {
+      "bytes": 34847,
+      "sha256": "68830fe942302c1e049992192b17cc64f8ba8625e16258131f6ff69cd26b9ddc"
+    },
+    "reasons.csv": {
+      "bytes": 1256,
+      "sha256": "feac5e60164795273c9570f61fc7f95eb7475e65795f49bd25cebeb00308d5c4"
+    }
+  },
+  "full_replay": {
+    "status": "pass",
+    "full_row_level": true,
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "rows": {
+      "metrics.csv": 192,
+      "gates.csv": 72,
+      "diagnostics.csv": 78,
+      "reasons.csv": 18,
+      "high_support_cuts.csv": 2,
+      "feature_envelopes.csv": 6,
+      "decisions.csv": 146362
+    }
+  },
+  "downloaded_audit": {
+    "status": "pass",
+    "rows": 146362,
+    "metric_rows": 192,
+    "gate_rows": 72,
+    "reference_exact": true,
+    "alert_only_transition": true,
+    "primary_gate_counts": {
+      "reused_prior_states": {
+        "pass": 5,
+        "fail": 4
+      },
+      "untouched_new_states": {
+        "pass": 8,
+        "fail": 1
+      }
+    }
+  },
+  "earlier_failed_runs": [
+    {
+      "run": 50898667942,
+      "cause": "Historical UCI source archive missing before tests; v0.8 simulation not reached"
+    },
+    {
+      "run": 50898876204,
+      "cause": "Historical UCI holdout_predictions.csv not generated; 75 tests passed, one failed; v0.8 simulation not reached"
+    }
+  ]
+}
