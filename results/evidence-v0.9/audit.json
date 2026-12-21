@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "scenario_rows": 324,
+  "stage_rows": 372,
+  "primary_rows": 12,
+  "historical_checks": 1296,
+  "historical_pass_rows": 324,
+  "no_field_predictions": true,
+  "field_not_comparable_rows": 183095,
+  "max_element_residual": 2.298161660974074e-14,
+  "max_parcel_energy_scaled": 2.134256672826744e-05,
+  "max_historical_temperature_delta_K": 2.1803507138429268e-05,
+  "max_historical_inventory_abs_delta": {
+    "NO": 3.776899105967235e-11,
+    "NO2": 9.559840468071137e-12,
+    "CO": 1.151522860355289e-11
+  },
+  "max_frozen_mix_rate_delta": 4.163336342344337e-17
+}

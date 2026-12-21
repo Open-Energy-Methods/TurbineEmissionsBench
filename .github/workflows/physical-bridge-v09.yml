@@ -1,0 +1,47 @@
+name: Verify v0.9 CombustionBench physics bridge
+on:
+  push:
+    paths:
+      - physical_bridge.py
+      - audit_v09.py
+      - verify_v09_replay.py
+      - requirements-bridge.txt
+      - tests/test_physical_bridge.py
+      - data/benchmarks/v09_*
+      - .github/workflows/physical-bridge-v09.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      COMBUSTIONBENCH_PATH: upstream
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Open-Energy-Methods/CombustionBench
+          ref: 0dac7fe1164f33e966707d2f17751d9d61eb18c2
+          path: upstream
+          persist-credentials: false
+      - run: test "$(git -C upstream rev-parse HEAD)" = "0dac7fe1164f33e966707d2f17751d9d61eb18c2"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-bridge.txt
+      - run: python -m pytest -q -W error tests/test_physical_bridge.py
+      - run: python physical_bridge.py --upstream upstream
+      - run: python audit_v09.py
+      - run: python verify_v09_replay.py results/evidence-v0.9 results/v0.9-bridge --compact
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v09-physical-bridge-evidence
+          path: results/v0.9-bridge/
+          if-no-files-found: error

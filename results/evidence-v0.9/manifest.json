@@ -1,0 +1,52 @@
+{
+  "protocol": "TEB-v0.9-physical-bridge-v1",
+  "protocol_sha256": "c35e601b531d269067c2490e994b5c6a715ecca6cf5174bb421217d4e0a76b6f",
+  "upstream_commit": "0dac7fe1164f33e966707d2f17751d9d61eb18c2",
+  "upstream_files_sha256": {
+    "combustion_bench/mixtures.py": "0ce6d3bb5c4e29e8cb65404550aa8e1f8d62677074d3b22fe8c54ab403703cb4",
+    "combustion_bench/reactor_network.py": "6ae764856b585038dd11eac3de66f9d60de89ab11456a9101276d7ca9881103d",
+    "combustion_bench/quench.py": "f316563076cbdb3282e825483cb006a513e220b73fc6e6ad9497b944949c5a31",
+    "combustion_bench/__init__.py": "b9c07873567eb5255c295f792c59f31bbb4dc3814d5c7ae27791311f2741c23a",
+    "combustion_bench/residence_audit.py": "20fffb9d17606e90804edcf30b176c7ebb147c26c241c411185c283cf7510819",
+    "scripts/run_quench.py": "fdbe123e98ac06777843913541613fbc6408f884ed612d7fc9a736fdb2512917"
+  },
+  "mechanism": {
+    "name": "gri30.yaml",
+    "cantera": "3.2.0",
+    "sha256": "06650b1e0ee0012f6903d5328b1bb218cb6007d07f8ebe375d18f24811039345",
+    "release_source": "https://github.com/Cantera/cantera/blob/v3.2.0/data/gri30.yaml"
+  },
+  "reference": {
+    "commit": "f6d9a5cbba36877ecc8c967287bbfa474e99d649",
+    "run": 49933714611,
+    "artifact_id": 17060718590,
+    "archive_sha256": "4de83bbab8e24585a315d73d27c8b78c22357b60bae9214befe16f131cccb8e1",
+    "member": "results/quench/quench_sweep.csv",
+    "member_sha256": "a84bd3716a644ae9d5f8b6d76288c6e06e73dd90715bf6acadfb39d9eac4948e",
+    "projection": "data/benchmarks/v09_quench_reference.csv",
+    "projection_sha256": "1306125d18e1d2db0e87301a7c37ee88ebebca3a20628b27d9b129f1f162682f",
+    "keys": [
+      "p_bar",
+      "h2_vol_pct",
+      "phi_primary",
+      "air_mass_per_primary",
+      "specific_UA_W_per_kg_K",
+      "quench_ms"
+    ],
+    "values": [
+      "exit_T_K",
+      "exit_NO_mol_per_kg_primary",
+      "exit_NO2_mol_per_kg_primary",
+      "exit_CO_mol_per_kg_primary"
+    ],
+    "rows": 324
+  },
+  "stage_rows": 372,
+  "primary_rows": 12,
+  "scenario_rows": 324,
+  "historical_pass": 324,
+  "hydrogen_pairs": 162,
+  "field_rows": 183095,
+  "field_comparable_rows": 0,
+  "kind": "SYNTHETIC_FORWARD_NOT_FIELD_VALIDATED"
+}

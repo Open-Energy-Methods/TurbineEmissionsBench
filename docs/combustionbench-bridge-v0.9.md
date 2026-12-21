@@ -1,7 +1,7 @@
-# CombustionBench → TurbineEmissionsBench v0.9 integration contract (proposed)
+# CombustionBench → TurbineEmissionsBench v0.9 integration contract
 
 ## Status and boundary
-The pinned CombustionBench source is [0dac7fe1164f33e966707d2f17751d9d61eb18c2](https://github.com/Open-Energy-Methods/CombustionBench/tree/0dac7fe1164f33e966707d2f17751d9d61eb18c2), specifically [D20b evidence](https://github.com/Open-Energy-Methods/CombustionBench/tree/0dac7fe1164f33e966707d2f17751d9d61eb18c2/results/evidence-v0.4d20b). D20b establishes numerical branch/profile reconstruction evidence for its modeled conditions, not measured commercial turbine NOx rate accuracy. The contract is a proposed interface, not an implemented coupling or a validation result.
+The pinned CombustionBench source is [0dac7fe1164f33e966707d2f17751d9d61eb18c2](https://github.com/Open-Energy-Methods/CombustionBench/tree/0dac7fe1164f33e966707d2f17751d9d61eb18c2), specifically [D20b evidence](https://github.com/Open-Energy-Methods/CombustionBench/tree/0dac7fe1164f33e966707d2f17751d9d61eb18c2/results/evidence-v0.4d20b). D20b establishes numerical branch/profile reconstruction evidence for its modeled conditions, not measured commercial turbine NOx rate accuracy. This contract is implemented for a synthetic, controlled-condition forward bridge; see [implementation and evidence](physical-bridge-v0.9.md). It is not a field validation result.
 
 Separate three layers:
 1. CombustionBench: audited forward chemistry/transport calculations with fully specified conditions and mechanism.
