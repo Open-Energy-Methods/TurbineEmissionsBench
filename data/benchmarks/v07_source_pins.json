@@ -1,0 +1,20 @@
+[
+  {
+    "state": "MA",
+    "year": 2024,
+    "record": 15059567,
+    "file": "emissions-hourly-2024-ma.csv",
+    "available": true,
+    "md5": "90cef8d4ceca17d191d4a46a84402d51",
+    "publisher_bytes": 110894318
+  },
+  {
+    "state": "VT",
+    "year": 2024,
+    "record": 15059567,
+    "file": "emissions-hourly-2024-vt.csv",
+    "available": true,
+    "md5": "8d9d217799e0b7ae92ce5b19b897f7d7",
+    "publisher_bytes": 6162797
+  }
+]
