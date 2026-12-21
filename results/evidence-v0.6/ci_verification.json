@@ -1,0 +1,63 @@
+{
+  "status": "pass",
+  "full_row_level": true,
+  "rtol": 1e-08,
+  "atol": 1e-10,
+  "rows": {
+    "point_metrics.csv": 260,
+    "warning_metrics.csv": 286,
+    "gates.csv": 6,
+    "fits.csv": 189,
+    "points.csv": 1056370,
+    "warnings.csv": 1162007,
+    "support.csv": 316911
+  },
+  "workflow_run": 50822820189,
+  "baseline_run": 50822820230,
+  "study_commit": "344687e4458d4c186340f82b91b0d1dfe4d74f64",
+  "protocol_commit": "703ecb455397f104a206c7c514738630dd896597",
+  "artifact_id": 17448400015,
+  "artifact_sha256": "92665e4bc8deeb2dc4cef9fca3dcbac12547ab06583333638c8b8aa4e6b8b99c",
+  "artifact_expires": "2027-03-21T14:30:40Z",
+  "hosted_workflow": "success",
+  "baseline_workflow": "success",
+  "research_gates": "one pass, four fail, one insufficient",
+  "artifact_members": {
+    "point_metrics.csv": {
+      "sha256": "6f9caf589b339978dd94cca3165823f8ba20e92346e4df85433239f8e0ca3b00",
+      "bytes": 31040
+    },
+    "warnings.csv": {
+      "sha256": "cf9c75dba9bfad00a0036dd7bce398672f5eaba2451dcfd88985e5ef8de152cc",
+      "bytes": 201442056
+    },
+    "audit.json": {
+      "sha256": "1e6ef2fed77faaabbb239538fb19358ff8fc2b4404980d4d22dccb66d176ae63",
+      "bytes": 231
+    },
+    "points.csv": {
+      "sha256": "c973a318c8d2b544729f66d6196defce801622e4d70e40919e43a728cc33bce5",
+      "bytes": 137843714
+    },
+    "gates.csv": {
+      "sha256": "cc08f0f049e94353bf6d55b3f5f5be6389e9d8db4af609056a0360794d53ea2f",
+      "bytes": 336
+    },
+    "fits.csv": {
+      "sha256": "58a37de73af77e2af7cd8b721224e905f3df35cd201e1d67d036ceb2f44b4829",
+      "bytes": 43862
+    },
+    "support.csv": {
+      "sha256": "3d534e456a32d149fb380c7ded3dd5c5fe90222cf09b55f6bd219715e0c68d21",
+      "bytes": 23769665
+    },
+    "warning_metrics.csv": {
+      "sha256": "7315fa69e7065fe64afaac6853fef1f7598911af3757650431f777fa67fc30dd",
+      "bytes": 40561
+    },
+    "manifest.json": {
+      "sha256": "48bf875360d45d3d545ee3fcec08b0354dbc501a0fab4bde20253d5eec6a42c7",
+      "bytes": 2884
+    }
+  }
+}
