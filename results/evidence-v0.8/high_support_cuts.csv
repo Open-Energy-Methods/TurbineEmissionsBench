@@ -1,0 +1,3 @@
+unit_type,fit_n,fit_high_n,cal_high_n,cut90,cut95,qualified
+Combined cycle,49017,1507,258,1.124762740772314,1.2952405203508397,True
+Combustion turbine,2742,314,1,,,False

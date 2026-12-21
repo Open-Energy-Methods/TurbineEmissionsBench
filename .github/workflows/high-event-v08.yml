@@ -1,0 +1,67 @@
+name: Verify v0.8 high-event coverage
+on:
+  push:
+    paths:
+      - high_event_coverage.py
+      - audit_v08.py
+      - verify_v08_replay.py
+      - tests/test_high_event_coverage.py
+      - data/benchmarks/v08_high_event_coverage_protocol.json
+      - .github/workflows/high-event-v08.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt scipy==1.17.0
+      - run: python -m pytest -q
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 50625193752
+          name: fixed-epa-de-2023-2024
+          path: data/external
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 50626761363
+          name: fixed-epa-me-nh-2024
+          path: data/external
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 50685425368
+          name: v05-fixed-ct-ri-source
+          path: data/external
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 50893857337
+          name: v07-fixed-ma-vt-source
+          path: data/external
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 50893857337
+          name: v07-rare-event-evidence
+          path: hosted-v07
+      - run: python high_event_coverage.py
+      - run: python audit_v08.py
+      - run: python verify_v08_replay.py results/evidence-v0.8 results/v0.8-coverage --compact
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v08-high-event-coverage-evidence
+          path: results/v0.8-coverage/
+          if-no-files-found: error

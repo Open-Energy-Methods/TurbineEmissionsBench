@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "rows": 146362,
+  "metric_rows": 192,
+  "gate_rows": 72,
+  "reference_exact": true,
+  "alert_only_transition": true,
+  "primary_gate_counts": {
+    "reused_prior_states": {
+      "pass": 5,
+      "fail": 4
+    },
+    "untouched_new_states": {
+      "pass": 8,
+      "fail": 1
+    }
+  }
+}

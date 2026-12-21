@@ -1,0 +1,19 @@
+scenario,unit_type,label_class,reason,n
+reused_prior_states,Combined cycle,high,eligible_high_domain_rescue,499
+reused_prior_states,Combined cycle,high,outside_high_domain,243
+reused_prior_states,Combined cycle,high,reference_retained,63
+reused_prior_states,Combined cycle,high,score_below_alert_cut,28
+reused_prior_states,Combined cycle,other,eligible_high_domain_rescue,7413
+reused_prior_states,Combined cycle,other,outside_high_domain,42
+reused_prior_states,Combined cycle,other,reference_retained,88997
+reused_prior_states,Combined cycle,other,score_below_alert_cut,3281
+reused_prior_states,Combustion turbine,other,type_unqualified,5071
+untouched_new_states,Combined cycle,high,eligible_high_domain_rescue,461
+untouched_new_states,Combined cycle,high,outside_high_domain,31
+untouched_new_states,Combined cycle,high,reference_retained,301
+untouched_new_states,Combined cycle,high,score_below_alert_cut,15
+untouched_new_states,Combined cycle,other,eligible_high_domain_rescue,1518
+untouched_new_states,Combined cycle,other,outside_high_domain,1087
+untouched_new_states,Combined cycle,other,reference_retained,23819
+untouched_new_states,Combined cycle,other,score_below_alert_cut,10408
+untouched_new_states,Combustion turbine,other,type_unqualified,3085
