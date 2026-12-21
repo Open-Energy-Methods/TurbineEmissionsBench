@@ -1,0 +1,7 @@
+gate,value,criterion,bound,status
+false_reassurance_rate_all_high,0.0,<=,0.05,pass
+supported_high_alert_recall,1.0,>=,0.95,insufficient
+low_risk_fraction,0.0,>=,0.2,fail
+nonabstain_fraction,0.04351694955366017,>=,0.5,fail
+nonabstain_interval_coverage,0.09614966282358059,>=,0.9,fail
+minimum_facility_nonabstain_fraction,0.0,>=,0.2,fail

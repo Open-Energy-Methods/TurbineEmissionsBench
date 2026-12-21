@@ -1,0 +1,38 @@
+name: Verify v0.6 site adaptation diagnostic
+on:
+  push:
+    paths:
+      - site_adaptation.py
+      - audit_v06.py
+      - verify_v06_replay.py
+      - tests/test_site_adaptation.py
+      - data/benchmarks/v06_site_adaptation_protocol.json
+      - .github/workflows/site-adaptation-v06.yml
+      - results/evidence-v0.6/**
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt scipy==1.17.0
+      - run: python -m pytest -q tests/test_site_adaptation.py tests/test_tail.py tests/test_transfer.py tests/test_external_benchmark.py
+      - run: python acquire_external.py
+      - run: python acquire_transfer.py
+      - run: python acquire_tail.py
+      - run: python site_adaptation.py
+      - run: python audit_v06.py
+      - run: python verify_v06_replay.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v06-site-adaptation-evidence
+          path: results/v0.6-adaptation/
+          if-no-files-found: error

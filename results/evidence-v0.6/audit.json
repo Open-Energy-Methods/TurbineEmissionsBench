@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "evaluation_rows": 105637,
+  "evaluation_facilities": 21,
+  "point_rows": 1056370,
+  "warning_rows": 1162007,
+  "support_rows": 316911,
+  "gates": {
+    "fail": 4,
+    "pass": 1,
+    "insufficient": 1
+  }
+}
