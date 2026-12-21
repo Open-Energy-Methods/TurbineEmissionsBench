@@ -1,0 +1,23 @@
+role,state,unit_type,n,high_n,facilities,first,last
+fit,CT,Combined cycle,19524,59,7,2024-01-01,2024-03-31
+fit,CT,Combustion turbine,1984,0,4,2024-01-01,2024-03-29
+fit,DE,Combined cycle,14282,1228,3,2023-01-01,2023-09-20
+fit,DE,Combustion turbine,758,314,3,2023-01-12,2023-09-30
+fit,ME,Combined cycle,5460,139,3,2024-01-01,2024-03-31
+fit,NH,Combined cycle,2549,17,2,2024-01-01,2024-03-31
+fit,RI,Combined cycle,7202,64,5,2024-01-01,2024-03-31
+risk_cal,CT,Combined cycle,5659,131,7,2024-04-01,2024-04-30
+risk_cal,CT,Combustion turbine,534,0,4,2024-04-01,2024-04-30
+risk_cal,ME,Combined cycle,1688,41,3,2024-04-01,2024-04-30
+risk_cal,NH,Combined cycle,1068,17,2,2024-04-01,2024-04-30
+risk_cal,RI,Combined cycle,2513,33,5,2024-04-01,2024-04-30
+threshold_cal,CT,Combined cycle,13269,45,7,2024-05-01,2024-06-30
+threshold_cal,CT,Combustion turbine,1558,1,4,2024-05-01,2024-06-30
+threshold_cal,ME,Combined cycle,5088,47,3,2024-05-01,2024-06-30
+threshold_cal,NH,Combined cycle,2808,30,2,2024-05-01,2024-06-30
+threshold_cal,RI,Combined cycle,9582,136,5,2024-05-01,2024-06-30
+reused_test,CT,Combined cycle,47892,268,7,2024-07-01,2024-12-31
+reused_test,CT,Combustion turbine,5071,0,4,2024-07-01,2024-12-28
+reused_test,ME,Combined cycle,15626,126,3,2024-07-01,2024-12-31
+reused_test,NH,Combined cycle,8170,124,2,2024-07-01,2024-12-29
+reused_test,RI,Combined cycle,28878,315,5,2024-07-01,2024-12-31

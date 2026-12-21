@@ -1,0 +1,291 @@
+classifier,level,group,unit_type,bin,n,high,risk
+row_logit,global,all,all,0,1215,0,0.0008216926869350862
+row_logit,type,Combined cycle,Combined cycle,0,1215,0,0.0001161403091074327
+row_logit,site_diagnostic_only,CT:56047,Combined cycle,0,1046,0,1.864210419059915e-05
+row_logit,site_diagnostic_only,CT:568,Combined cycle,0,145,0,6.732771542459866e-05
+row_logit,site_diagnostic_only,NH:55661,Combined cycle,0,21,0,0.00010510435213342325
+row_logit,site_diagnostic_only,RI:55107,Combined cycle,0,3,0,0.0001144239498595396
+row_logit,type,Combustion turbine,Combustion turbine,0,0,0,0.0008216926869350862
+row_logit,global,all,all,1,1313,0,0.0007604562737642585
+row_logit,type,Combined cycle,Combined cycle,1,1313,0,0.00010052297075535473
+row_logit,site_diagnostic_only,CT:55126,Combined cycle,1,1,0,0.00010002285647298979
+row_logit,site_diagnostic_only,CT:56047,Combined cycle,1,61,0,7.70290963642565e-05
+row_logit,site_diagnostic_only,CT:56798,Combined cycle,1,5,0,9.80711909808339e-05
+row_logit,site_diagnostic_only,CT:568,Combined cycle,1,17,0,9.2647899313691e-05
+row_logit,site_diagnostic_only,ME:55294,Combined cycle,1,8,0,9.665670264937955e-05
+row_logit,site_diagnostic_only,NH:55170,Combined cycle,1,426,0,3.2115965097557426e-05
+row_logit,site_diagnostic_only,NH:55661,Combined cycle,1,158,0,5.615808422086857e-05
+row_logit,site_diagnostic_only,RI:55048,Combined cycle,1,146,0,5.810576344240158e-05
+row_logit,site_diagnostic_only,RI:55107,Combined cycle,1,491,0,2.9094926412548406e-05
+row_logit,type,Combustion turbine,Combustion turbine,1,0,0,0.0007604562737642585
+row_logit,global,all,all,2,1561,0,0.0006397952655150352
+row_logit,type,Combined cycle,Combined cycle,2,1561,0,7.266272180749973e-05
+row_logit,site_diagnostic_only,CT:55042,Combined cycle,2,172,0,3.9065979466397704e-05
+row_logit,site_diagnostic_only,CT:55126,Combined cycle,2,629,0,1.753021032750295e-05
+row_logit,site_diagnostic_only,CT:56047,Combined cycle,2,12,0,6.854973755424502e-05
+row_logit,site_diagnostic_only,CT:56798,Combined cycle,2,6,0,7.054633185194149e-05
+row_logit,site_diagnostic_only,CT:568,Combined cycle,2,1,0,7.230121572885546e-05
+row_logit,site_diagnostic_only,ME:55100,Combined cycle,2,2,0,7.194328891831657e-05
+row_logit,site_diagnostic_only,ME:55294,Combined cycle,2,387,0,2.475731577768304e-05
+row_logit,site_diagnostic_only,NH:55170,Combined cycle,2,124,0,4.485353197993811e-05
+row_logit,site_diagnostic_only,NH:55661,Combined cycle,2,29,0,6.34608924082967e-05
+row_logit,site_diagnostic_only,RI:55048,Combined cycle,2,151,0,4.1403260289173634e-05
+row_logit,site_diagnostic_only,RI:55107,Combined cycle,2,48,0,5.859896919959656e-05
+row_logit,type,Combustion turbine,Combustion turbine,2,0,0,0.0006397952655150352
+row_logit,global,all,all,3,1480,0,0.0006747638326585695
+row_logit,type,Combined cycle,Combined cycle,3,1480,0,8.032902769744874e-05
+row_logit,site_diagnostic_only,CT:55042,Combined cycle,3,542,0,2.1652029028961925e-05
+row_logit,site_diagnostic_only,CT:55126,Combined cycle,3,386,0,2.7416050408685574e-05
+row_logit,site_diagnostic_only,CT:56047,Combined cycle,3,53,0,6.350120766596738e-05
+row_logit,site_diagnostic_only,CT:56798,Combined cycle,3,6,0,7.798934727907644e-05
+row_logit,site_diagnostic_only,CT:568,Combined cycle,3,2,0,7.95336907895532e-05
+row_logit,site_diagnostic_only,ME:55100,Combined cycle,3,13,0,7.542631708680632e-05
+row_logit,site_diagnostic_only,ME:55294,Combined cycle,3,238,0,3.6679921323035955e-05
+row_logit,site_diagnostic_only,NH:55170,Combined cycle,3,36,0,6.807544720122774e-05
+row_logit,site_diagnostic_only,NH:55661,Combined cycle,3,42,0,6.638762619623862e-05
+row_logit,site_diagnostic_only,RI:55048,Combined cycle,3,105,0,5.267477226062212e-05
+row_logit,site_diagnostic_only,RI:55107,Combined cycle,3,57,0,6.251286202136088e-05
+row_logit,type,Combustion turbine,Combustion turbine,3,0,0,0.0006747638326585695
+row_logit,global,all,all,4,946,0,0.0010548523206751054
+row_logit,type,Combined cycle,Combined cycle,4,945,0,0.0001842536804672673
+row_logit,site_diagnostic_only,CT:55042,Combined cycle,4,102,0,0.00012202230494521013
+row_logit,site_diagnostic_only,CT:55126,Combined cycle,4,133,0,0.0001106628711515119
+row_logit,site_diagnostic_only,CT:55149,Combined cycle,4,341,0,6.811596320416536e-05
+row_logit,site_diagnostic_only,CT:56047,Combined cycle,4,22,0,0.00016599430672726784
+row_logit,site_diagnostic_only,CT:56798,Combined cycle,4,3,0,0.00018153071967218454
+row_logit,site_diagnostic_only,ME:55068,Combined cycle,4,72,0,0.00013548064740240244
+row_logit,site_diagnostic_only,ME:55100,Combined cycle,4,39,0,0.00015418718030733665
+row_logit,site_diagnostic_only,ME:55294,Combined cycle,4,28,0,0.0001616260354976029
+row_logit,site_diagnostic_only,NH:55170,Combined cycle,4,13,0,0.00017300815067349044
+row_logit,site_diagnostic_only,NH:55661,Combined cycle,4,28,0,0.0001616260354976029
+row_logit,site_diagnostic_only,RI:55048,Combined cycle,4,48,0,0.0001485916777961833
+row_logit,site_diagnostic_only,RI:55107,Combined cycle,4,116,0,0.00011661625346029577
+row_logit,type,Combustion turbine,Combustion turbine,4,1,0,0.0010496042991792094
+row_logit,site_diagnostic_only,CT:54605,Combustion turbine,4,1,0,0.0010443823872429943
+row_logit,global,all,all,5,1454,0,0.0006868131868131869
+row_logit,type,Combined cycle,Combined cycle,5,1420,0,8.479175145841814e-05
+row_logit,site_diagnostic_only,CT:55042,Combined cycle,5,73,0,6.211849923693635e-05
+row_logit,site_diagnostic_only,CT:55126,Combined cycle,5,108,0,5.505957886910268e-05
+row_logit,site_diagnostic_only,CT:55149,Combined cycle,5,891,0,1.554385911245062e-05
+row_logit,site_diagnostic_only,CT:56047,Combined cycle,5,31,0,7.341277182547024e-05
+row_logit,site_diagnostic_only,CT:56798,Combined cycle,5,2,0,8.395222916675062e-05
+row_logit,site_diagnostic_only,ME:55068,Combined cycle,5,114,0,5.400748500536187e-05
+row_logit,site_diagnostic_only,ME:55100,Combined cycle,5,25,0,7.537044574081612e-05
+row_logit,site_diagnostic_only,ME:55294,Combined cycle,5,102,0,5.615347778703187e-05
+row_logit,site_diagnostic_only,NH:55170,Combined cycle,5,13,0,7.961666803607336e-05
+row_logit,site_diagnostic_only,NH:55661,Combined cycle,5,30,0,7.37319577899288e-05
+row_logit,site_diagnostic_only,RI:55048,Combined cycle,5,31,0,7.341277182547024e-05
+row_logit,type,Combustion turbine,Combustion turbine,5,34,0,0.0005870198177890486
+row_logit,site_diagnostic_only,CT:54605,Combustion turbine,5,34,0,0.0005017263399906399
+row_logit,global,all,all,6,562,0,0.0017730496453900709
+row_logit,type,Combined cycle,Combined cycle,6,511,0,0.0004987481421631705
+row_logit,site_diagnostic_only,CT:55042,Combined cycle,6,55,0,0.0003911750134613102
+row_logit,site_diagnostic_only,CT:55126,Combined cycle,6,105,0,0.0003270479620742102
+row_logit,site_diagnostic_only,CT:55149,Combined cycle,6,153,0,0.0002825768510839493
+row_logit,site_diagnostic_only,CT:56047,Combined cycle,6,17,0,0.00045967570706283
+row_logit,site_diagnostic_only,ME:55068,Combined cycle,6,62,0,0.00038072377264364163
+row_logit,site_diagnostic_only,ME:55100,Combined cycle,6,46,0,0.00040548629444160205
+row_logit,site_diagnostic_only,NH:55170,Combined cycle,6,60,0,0.0003836524170485927
+row_logit,site_diagnostic_only,NH:55661,Combined cycle,6,2,0,0.0004938100417457133
+row_logit,site_diagnostic_only,RI:55048,Combined cycle,6,11,0,0.0004727470541831
+row_logit,type,Combustion turbine,Combustion turbine,6,51,0,0.0014127885620638016
+row_logit,site_diagnostic_only,CT:54605,Combustion turbine,6,51,0,0.0011257279378994436
+row_logit,global,all,all,7,358,2,0.008333333333333333
+row_logit,type,Combined cycle,Combined cycle,7,304,2,0.007275132275132276
+row_logit,site_diagnostic_only,CT:55042,Combined cycle,7,19,0,0.006643956415645914
+row_logit,site_diagnostic_only,CT:55149,Combined cycle,7,137,0,0.004317585919959808
+row_logit,site_diagnostic_only,ME:55068,Combined cycle,7,59,0,0.005617862760719904
+row_logit,site_diagnostic_only,ME:55100,Combined cycle,7,25,0,0.006466784244562023
+row_logit,site_diagnostic_only,ME:55294,Combined cycle,7,2,2,0.017104091361517103
+row_logit,site_diagnostic_only,NH:55170,Combined cycle,7,51,0,0.005796918147515757
+row_logit,site_diagnostic_only,NH:55661,Combined cycle,7,3,0,0.007167618005056429
+row_logit,site_diagnostic_only,RI:55048,Combined cycle,7,8,0,0.006995319495319495
+row_logit,type,Combustion turbine,Combustion turbine,7,54,0,0.006561679790026247
+row_logit,site_diagnostic_only,CT:54605,Combustion turbine,7,54,0,0.005166677000020667
+row_logit,global,all,all,8,926,45,0.04956896551724138
+row_logit,type,Combined cycle,Combined cycle,8,671,45,0.06304683479155945
+row_logit,site_diagnostic_only,CT:10567,Combined cycle,8,17,17,0.13644869566042345
+row_logit,site_diagnostic_only,CT:55042,Combined cycle,8,12,0,0.05947814602977307
+row_logit,site_diagnostic_only,CT:55126,Combined cycle,8,1,1,0.06770829332493478
+row_logit,site_diagnostic_only,CT:55149,Combined cycle,8,155,0,0.03551934354454053
+row_logit,site_diagnostic_only,ME:55068,Combined cycle,8,162,0,0.034832505409701356
+row_logit,site_diagnostic_only,ME:55100,Combined cycle,8,4,1,0.06671258312897985
+row_logit,site_diagnostic_only,ME:55294,Combined cycle,8,22,22,0.15589804936176527
+row_logit,site_diagnostic_only,NH:55170,Combined cycle,8,9,1,0.06511658831728177
+row_logit,site_diagnostic_only,NH:55661,Combined cycle,8,9,3,0.07468596630771239
+row_logit,site_diagnostic_only,RI:3236,Combined cycle,8,227,0,0.029530133391831123
+row_logit,site_diagnostic_only,RI:51030,Combined cycle,8,32,0,0.054350719647896076
+row_logit,site_diagnostic_only,RI:54324,Combined cycle,8,20,0,0.05731530435596314
+row_logit,site_diagnostic_only,RI:55107,Combined cycle,8,1,0,0.06273316894682532
+row_logit,type,Combustion turbine,Combustion turbine,8,255,0,0.02178855627131489
+row_logit,site_diagnostic_only,CT:54605,Combustion turbine,8,255,0,0.009577387372006545
+row_logit,global,all,all,9,1647,175,0.10673135233474833
+row_logit,type,Combined cycle,Combined cycle,9,1508,175,0.11495683282608295
+row_logit,site_diagnostic_only,CT:10567,Combined cycle,9,106,106,0.42154041361181893
+row_logit,site_diagnostic_only,CT:55042,Combined cycle,9,5,0,0.11215300763520289
+row_logit,site_diagnostic_only,CT:55126,Combined cycle,9,1,1,0.11936003266276911
+row_logit,site_diagnostic_only,CT:55149,Combined cycle,9,83,3,0.09184228468274414
+row_logit,site_diagnostic_only,CT:56798,Combined cycle,9,3,3,0.1280362884986039
+row_logit,site_diagnostic_only,ME:55068,Combined cycle,9,267,5,0.0599386864351533
+row_logit,site_diagnostic_only,ME:55100,Combined cycle,9,9,9,0.15306873954649086
+row_logit,site_diagnostic_only,ME:55294,Combined cycle,9,2,2,0.12371963646146827
+row_logit,site_diagnostic_only,NH:55170,Combined cycle,9,4,3,0.12740865963341466
+row_logit,site_diagnostic_only,NH:55661,Combined cycle,9,10,10,0.15710174554865045
+row_logit,site_diagnostic_only,RI:3236,Combined cycle,9,40,26,0.2041306940217358
+row_logit,site_diagnostic_only,RI:51030,Combined cycle,9,857,3,0.024589750771255053
+row_logit,site_diagnostic_only,RI:54324,Combined cycle,9,117,0,0.0725279702372763
+row_logit,site_diagnostic_only,RI:55048,Combined cycle,9,4,4,0.1323106204177284
+row_logit,type,Combustion turbine,Combustion turbine,9,139,0,0.06296834946002851
+row_logit,site_diagnostic_only,CT:54605,Combustion turbine,9,43,0,0.05182580202471482
+row_logit,site_diagnostic_only,CT:55517,Combustion turbine,9,71,0,0.04647110661256716
+row_logit,site_diagnostic_only,CT:56629,Combustion turbine,9,23,0,0.05647385601796279
+row_logit,site_diagnostic_only,CT:6635,Combustion turbine,9,2,0,0.06234490045547377
+facility_tail_logit,global,all,all,0,1197,0,0.0008340283569641367
+facility_tail_logit,type,Combined cycle,Combined cycle,0,1197,0,0.00011940277121891721
+facility_tail_logit,site_diagnostic_only,CT:56047,Combined cycle,0,499,0,3.41638830383168e-05
+facility_tail_logit,site_diagnostic_only,CT:568,Combined cycle,0,132,0,7.192938025235977e-05
+facility_tail_logit,site_diagnostic_only,NH:55170,Combined cycle,0,566,0,3.117565828170162e-05
+facility_tail_logit,type,Combustion turbine,Combustion turbine,0,0,0,0.0008340283569641367
+facility_tail_logit,global,all,all,1,1318,0,0.0007575757575757576
+facility_tail_logit,type,Combined cycle,Combined cycle,1,1318,0,9.981235277677966e-05
+facility_tail_logit,site_diagnostic_only,CT:55126,Combined cycle,1,59,0,7.707517588940514e-05
+facility_tail_logit,site_diagnostic_only,CT:55149,Combined cycle,1,143,0,5.819962261036715e-05
+facility_tail_logit,site_diagnostic_only,CT:56047,Combined cycle,1,556,0,2.640538433248139e-05
+facility_tail_logit,site_diagnostic_only,CT:56798,Combined cycle,1,2,0,9.882411166017788e-05
+facility_tail_logit,site_diagnostic_only,CT:568,Combined cycle,1,24,0,8.91181721221247e-05
+facility_tail_logit,site_diagnostic_only,ME:55068,Combined cycle,1,19,0,9.115283358610014e-05
+facility_tail_logit,site_diagnostic_only,NH:55170,Combined cycle,1,33,0,8.567583929337309e-05
+facility_tail_logit,site_diagnostic_only,NH:55661,Combined cycle,1,165,0,5.469170015166009e-05
+facility_tail_logit,site_diagnostic_only,RI:55107,Combined cycle,1,317,0,3.861212873376389e-05
+facility_tail_logit,type,Combustion turbine,Combustion turbine,1,0,0,0.0007575757575757576
+facility_tail_logit,global,all,all,2,1363,0,0.0007326007326007326
+facility_tail_logit,type,Combined cycle,Combined cycle,2,1363,0,9.374289604615901e-05
+facility_tail_logit,site_diagnostic_only,CT:55042,Combined cycle,2,9,0,8.970612061833399e-05
+facility_tail_logit,site_diagnostic_only,CT:55126,Combined cycle,2,526,0,2.582448926891433e-05
+facility_tail_logit,site_diagnostic_only,CT:55149,Combined cycle,2,374,0,3.2663029981240074e-05
+facility_tail_logit,site_diagnostic_only,CT:56047,Combined cycle,2,27,0,8.259285995256301e-05
+facility_tail_logit,site_diagnostic_only,CT:56798,Combined cycle,2,5,0,9.145648394747221e-05
+facility_tail_logit,site_diagnostic_only,CT:568,Combined cycle,2,6,0,9.10125204331641e-05
+facility_tail_logit,site_diagnostic_only,ME:55068,Combined cycle,2,74,0,6.842547156653943e-05
+facility_tail_logit,site_diagnostic_only,NH:55170,Combined cycle,2,4,0,9.190480004525394e-05
+facility_tail_logit,site_diagnostic_only,NH:55661,Combined cycle,2,39,0,7.84459381139406e-05
+facility_tail_logit,site_diagnostic_only,RI:55048,Combined cycle,2,116,0,5.9330946864657606e-05
+facility_tail_logit,site_diagnostic_only,RI:55107,Combined cycle,2,183,0,4.895190394055301e-05
+facility_tail_logit,type,Combustion turbine,Combustion turbine,2,0,0,0.0007326007326007326
+facility_tail_logit,global,all,all,3,1893,0,0.0005277044854881266
+facility_tail_logit,type,Combined cycle,Combined cycle,3,1893,0,5.042565556503838e-05
+facility_tail_logit,site_diagnostic_only,CT:55042,Combined cycle,3,473,0,1.4985335977723142e-05
+facility_tail_logit,site_diagnostic_only,CT:55126,Combined cycle,3,321,0,1.9357257414602063e-05
+facility_tail_logit,site_diagnostic_only,CT:55149,Combined cycle,3,662,0,1.1699688066134194e-05
+facility_tail_logit,site_diagnostic_only,CT:56047,Combined cycle,3,35,0,4.291545154471351e-05
+facility_tail_logit,site_diagnostic_only,CT:56798,Combined cycle,3,6,0,4.8956947150522695e-05
+facility_tail_logit,site_diagnostic_only,CT:568,Combined cycle,3,3,0,4.9680448832550125e-05
+facility_tail_logit,site_diagnostic_only,ME:55068,Combined cycle,3,74,0,3.6807047857692244e-05
+facility_tail_logit,site_diagnostic_only,ME:55100,Combined cycle,3,2,0,4.9926391648552845e-05
+facility_tail_logit,site_diagnostic_only,NH:55170,Combined cycle,3,40,0,4.202137963753198e-05
+facility_tail_logit,site_diagnostic_only,NH:55661,Combined cycle,3,30,0,4.384839614351163e-05
+facility_tail_logit,site_diagnostic_only,RI:55048,Combined cycle,3,199,0,2.5276017827086903e-05
+facility_tail_logit,site_diagnostic_only,RI:55107,Combined cycle,3,48,0,4.066585126212772e-05
+facility_tail_logit,type,Combustion turbine,Combustion turbine,3,0,0,0.0005277044854881266
+facility_tail_logit,global,all,all,4,1197,0,0.0008340283569641367
+facility_tail_logit,type,Combined cycle,Combined cycle,4,1193,0,0.00011974563631933046
+facility_tail_logit,site_diagnostic_only,CT:55042,Combined cycle,4,195,0,6.063070193383821e-05
+facility_tail_logit,site_diagnostic_only,CT:55126,Combined cycle,4,114,0,7.627110593587928e-05
+facility_tail_logit,site_diagnostic_only,CT:55149,Combined cycle,4,147,0,6.901765782093975e-05
+facility_tail_logit,site_diagnostic_only,CT:56047,Combined cycle,4,36,0,0.00010147935281299192
+facility_tail_logit,site_diagnostic_only,CT:56798,Combined cycle,4,2,0,0.00011856003595973313
+facility_tail_logit,site_diagnostic_only,ME:55068,Combined cycle,4,57,0,9.3187265618156e-05
+facility_tail_logit,site_diagnostic_only,ME:55100,Combined cycle,4,9,0,0.00011458912566443106
+facility_tail_logit,site_diagnostic_only,ME:55294,Combined cycle,4,463,0,3.6122363897233924e-05
+facility_tail_logit,site_diagnostic_only,NH:55170,Combined cycle,4,57,0,9.3187265618156e-05
+facility_tail_logit,site_diagnostic_only,NH:55661,Combined cycle,4,19,0,0.00010935674549710544
+facility_tail_logit,site_diagnostic_only,RI:55048,Combined cycle,4,62,0,9.14088826865118e-05
+facility_tail_logit,site_diagnostic_only,RI:55107,Combined cycle,4,32,0,0.00010322899682700902
+facility_tail_logit,type,Combustion turbine,Combustion turbine,4,4,0,0.0008176748597687615
+facility_tail_logit,site_diagnostic_only,CT:55517,Combustion turbine,4,1,0,0.0008136068256405587
+facility_tail_logit,site_diagnostic_only,CT:56629,Combustion turbine,4,3,0,0.0008055909948460704
+facility_tail_logit,global,all,all,5,1184,0,0.0008431703204047217
+facility_tail_logit,type,Combined cycle,Combined cycle,5,1167,0,0.00012336069062249036
+facility_tail_logit,site_diagnostic_only,CT:55042,Combined cycle,5,145,0,7.151344383912484e-05
+facility_tail_logit,site_diagnostic_only,CT:55126,Combined cycle,5,162,0,6.815507769198363e-05
+facility_tail_logit,site_diagnostic_only,CT:55149,Combined cycle,5,198,0,6.199029679522129e-05
+facility_tail_logit,site_diagnostic_only,CT:56047,Combined cycle,5,41,0,0.00010237401711409988
+facility_tail_logit,site_diagnostic_only,CT:56798,Combined cycle,5,5,0,0.0001203518932902345
+facility_tail_logit,site_diagnostic_only,ME:55068,Combined cycle,5,94,0,8.39188371581567e-05
+facility_tail_logit,site_diagnostic_only,ME:55100,Combined cycle,5,42,0,0.00010195098398552922
+facility_tail_logit,site_diagnostic_only,ME:55294,Combined cycle,5,178,0,6.527020667856633e-05
+facility_tail_logit,site_diagnostic_only,NH:55170,Combined cycle,5,31,0,0.0001068057927467449
+facility_tail_logit,site_diagnostic_only,NH:55661,Combined cycle,5,48,0,9.948442792136319e-05
+facility_tail_logit,site_diagnostic_only,RI:3236,Combined cycle,5,15,0,0.00011475413081161894
+facility_tail_logit,site_diagnostic_only,RI:55048,Combined cycle,5,73,0,9.037413232416877e-05
+facility_tail_logit,site_diagnostic_only,RI:55107,Combined cycle,5,135,0,7.36481735059644e-05
+facility_tail_logit,type,Combustion turbine,Combustion turbine,5,17,0,0.0007771155026771628
+facility_tail_logit,site_diagnostic_only,CT:56629,Combustion turbine,5,17,0,0.0007162354863383989
+facility_tail_logit,global,all,all,6,777,0,0.0012836970474967907
+facility_tail_logit,type,Combined cycle,Combined cycle,6,774,0,0.0002635928228946182
+facility_tail_logit,site_diagnostic_only,CT:55042,Combined cycle,6,112,0,0.0001689697582657809
+facility_tail_logit,site_diagnostic_only,CT:55126,Combined cycle,6,146,0,0.00015236579358070417
+facility_tail_logit,site_diagnostic_only,CT:55149,Combined cycle,6,80,0,0.00018828058778187014
+facility_tail_logit,site_diagnostic_only,CT:56047,Combined cycle,6,46,0,0.00021430310804440504
+facility_tail_logit,site_diagnostic_only,CT:56798,Combined cycle,6,2,0,0.00026098299296496854
+facility_tail_logit,site_diagnostic_only,ME:55068,Combined cycle,6,58,0,0.00020433552162373505
+facility_tail_logit,site_diagnostic_only,ME:55100,Combined cycle,6,33,0,0.00022625993381512291
+facility_tail_logit,site_diagnostic_only,ME:55294,Combined cycle,6,63,0,0.0002004508158894435
+facility_tail_logit,site_diagnostic_only,NH:55661,Combined cycle,6,12,0,0.0002486724744288851
+facility_tail_logit,site_diagnostic_only,RI:3236,Combined cycle,6,187,0,0.00013622368108249003
+facility_tail_logit,site_diagnostic_only,RI:55048,Combined cycle,6,35,0,0.0002243343173571219
+facility_tail_logit,type,Combustion turbine,Combustion turbine,6,3,0,0.0012647261551692519
+facility_tail_logit,site_diagnostic_only,CT:56629,Combustion turbine,6,3,0,0.0012460356208564057
+facility_tail_logit,global,all,all,7,321,1,0.006191950464396285
+facility_tail_logit,type,Combined cycle,Combined cycle,7,321,1,0.004296334151399726
+facility_tail_logit,site_diagnostic_only,CT:55042,Combined cycle,7,39,0,0.0035952587041001892
+facility_tail_logit,site_diagnostic_only,CT:55126,Combined cycle,7,34,0,0.0036720804712818173
+facility_tail_logit,site_diagnostic_only,CT:55149,Combined cycle,7,43,0,0.003536077490863972
+facility_tail_logit,site_diagnostic_only,CT:56047,Combined cycle,7,2,0,0.004253796189504679
+facility_tail_logit,site_diagnostic_only,ME:55068,Combined cycle,7,39,0,0.0035952587041001892
+facility_tail_logit,site_diagnostic_only,ME:55100,Combined cycle,7,64,0,0.003254798599545247
+facility_tail_logit,site_diagnostic_only,ME:55294,Combined cycle,7,59,0,0.003317632549343418
+facility_tail_logit,site_diagnostic_only,NH:55170,Combined cycle,7,1,1,0.009250083732736045
+facility_tail_logit,site_diagnostic_only,NH:55661,Combined cycle,7,1,0,0.004274959354626593
+facility_tail_logit,site_diagnostic_only,RI:3236,Combined cycle,7,21,0,0.00388808520488663
+facility_tail_logit,site_diagnostic_only,RI:54324,Combined cycle,7,3,0,0.0042328415284726365
+facility_tail_logit,site_diagnostic_only,RI:55048,Combined cycle,7,15,0,0.003996589908278815
+facility_tail_logit,type,Combustion turbine,Combustion turbine,7,0,0,0.006191950464396285
+facility_tail_logit,global,all,all,8,758,30,0.04078947368421053
+facility_tail_logit,type,Combined cycle,Combined cycle,8,664,30,0.044164230019493184
+facility_tail_logit,site_diagnostic_only,CT:55042,Combined cycle,8,3,0,0.04351155666945141
+facility_tail_logit,site_diagnostic_only,CT:55126,Combined cycle,8,1,1,0.04891963186019222
+facility_tail_logit,site_diagnostic_only,CT:55149,Combined cycle,8,53,0,0.034912434798018324
+facility_tail_logit,site_diagnostic_only,CT:56798,Combined cycle,8,1,1,0.04891963186019222
+facility_tail_logit,site_diagnostic_only,ME:55068,Combined cycle,8,298,0,0.017736638562045454
+facility_tail_logit,site_diagnostic_only,ME:55100,Combined cycle,8,4,1,0.04820022550930704
+facility_tail_logit,site_diagnostic_only,ME:55294,Combined cycle,8,24,24,0.1465752053745475
+facility_tail_logit,site_diagnostic_only,NH:55170,Combined cycle,8,1,0,0.04394450748208276
+facility_tail_logit,site_diagnostic_only,NH:55661,Combined cycle,8,8,3,0.05688868271105114
+facility_tail_logit,site_diagnostic_only,RI:3236,Combined cycle,8,10,0,0.042061171447136364
+facility_tail_logit,site_diagnostic_only,RI:51030,Combined cycle,8,210,0,0.021543526838777163
+facility_tail_logit,site_diagnostic_only,RI:54324,Combined cycle,8,50,0,0.03533138401559455
+facility_tail_logit,site_diagnostic_only,RI:55107,Combined cycle,8,1,0,0.04394450748208276
+facility_tail_logit,type,Combustion turbine,Combustion turbine,8,94,0,0.02774794128177587
+facility_tail_logit,site_diagnostic_only,CT:54605,Combustion turbine,8,34,0,0.023716189129722967
+facility_tail_logit,site_diagnostic_only,CT:55517,Combustion turbine,8,60,0,0.02134457021675067
+facility_tail_logit,global,all,all,9,1454,191,0.13186813186813187
+facility_tail_logit,type,Combined cycle,Combined cycle,9,1038,191,0.17558451241811499
+facility_tail_logit,site_diagnostic_only,CT:10567,Combined cycle,9,123,123,0.4895260138811857
+facility_tail_logit,site_diagnostic_only,CT:55042,Combined cycle,9,4,0,0.1721416788412892
+facility_tail_logit,site_diagnostic_only,CT:55126,Combined cycle,9,1,1,0.1796860820080746
+facility_tail_logit,site_diagnostic_only,CT:55149,Combined cycle,9,60,3,0.14660347109085767
+facility_tail_logit,site_diagnostic_only,CT:56798,Combined cycle,9,2,2,0.18374704199813363
+facility_tail_logit,site_diagnostic_only,ME:55068,Combined cycle,9,23,5,0.17989642369337666
+facility_tail_logit,site_diagnostic_only,ME:55100,Combined cycle,9,9,9,0.21108565781637795
+facility_tail_logit,site_diagnostic_only,ME:55294,Combined cycle,9,2,2,0.18374704199813363
+facility_tail_logit,site_diagnostic_only,NH:55170,Combined cycle,9,3,3,0.18776799253016252
+facility_tail_logit,site_diagnostic_only,NH:55661,Combined cycle,9,10,10,0.21484239277915712
+facility_tail_logit,site_diagnostic_only,RI:3236,Combined cycle,9,34,26,0.2611833439471068
+facility_tail_logit,site_diagnostic_only,RI:51030,Combined cycle,9,679,3,0.04336393911674971
+facility_tail_logit,site_diagnostic_only,RI:54324,Combined cycle,9,84,0,0.12365106508317955
+facility_tail_logit,site_diagnostic_only,RI:55048,Combined cycle,9,4,4,0.19174952197854409
+facility_tail_logit,type,Combustion turbine,Combustion turbine,9,416,0,0.04281432852861425
+facility_tail_logit,site_diagnostic_only,CT:54605,Combustion turbine,9,404,0,0.014176929976362334
+facility_tail_logit,site_diagnostic_only,CT:55517,Combustion turbine,9,10,0,0.04077555097963262
+facility_tail_logit,site_diagnostic_only,CT:6635,Combustion turbine,9,2,0,0.04239042428575668

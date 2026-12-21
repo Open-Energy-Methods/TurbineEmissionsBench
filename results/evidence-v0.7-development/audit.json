@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "point_rows": 633822,
+  "warning_rows": 316911,
+  "risk_rows": 211274,
+  "calibration_rows": 87534,
+  "new_test_rows": 0,
+  "gate_counts": {
+    "reused_prior_states": {
+      "fail": 2,
+      "pass": 4
+    }
+  }
+}

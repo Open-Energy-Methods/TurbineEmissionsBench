@@ -1,0 +1,7 @@
+scenario,gate,value,criterion,bound,status
+reused_prior_states,false_reassurance_rate_all_high,0.021608643457382955,<=,0.05,pass
+reused_prior_states,supported_high_alert_recall,0.7142857142857143,>=,0.95,fail
+reused_prior_states,low_risk_fraction,0.7852646326571182,>=,0.2,pass
+reused_prior_states,nonabstain_fraction,0.8430758162386285,>=,0.5,pass
+reused_prior_states,minimum_facility_nonabstain_fraction,0.0,>=,0.2,fail
+reused_prior_states,point_feature_supported_interval_coverage,0.9766252425935258,>=,0.9,pass

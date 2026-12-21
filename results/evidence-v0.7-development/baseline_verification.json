@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "rows": 105637,
+  "source_keys_exact": true,
+  "labels_exact": true,
+  "max_abs_prediction_delta": 1.942890293094024e-15
+}
