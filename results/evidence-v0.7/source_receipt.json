@@ -1,0 +1,90 @@
+{
+  "de": [
+    {
+      "year": 2023,
+      "record": 15059521,
+      "file": "emissions-hourly-2023-de.csv",
+      "md5": "03dcb662dcb05e6cbbb228141c0d0a3b",
+      "url": "https://zenodo.org/records/15059521/files/emissions-hourly-2023-de.csv?download=1",
+      "bytes": 37221089,
+      "sha256": "ccfcd2990c4b8754a1599bd8499a352133fdc4a5d456cbb5ac030d40a4252662"
+    },
+    {
+      "year": 2024,
+      "record": 15059567,
+      "file": "emissions-hourly-2024-de.csv",
+      "md5": "fc52f0a2106a7991093c19e51ab8cfea",
+      "url": "https://zenodo.org/records/15059567/files/emissions-hourly-2024-de.csv?download=1",
+      "bytes": 37538294,
+      "sha256": "fe87e22f96cdb452641b6c80874da6f2b54c90809ee8d908f0527b19b25ac7b4"
+    }
+  ],
+  "me_nh": [
+    {
+      "state": "ME",
+      "year": 2024,
+      "record": 15059567,
+      "file": "emissions-hourly-2024-me.csv",
+      "md5": "0f56f3934bfad9bd8b9f93fe449cfd7c",
+      "url": "https://zenodo.org/records/15059567/files/emissions-hourly-2024-me.csv?download=1",
+      "bytes": 15453587,
+      "sha256": "1dd854cd06a036e31f97967eba276cc4be70d3c95cbf75d6826427152f143a11"
+    },
+    {
+      "state": "NH",
+      "year": 2024,
+      "record": 15059567,
+      "file": "emissions-hourly-2024-nh.csv",
+      "md5": "1bc1fc8d68790d0c2113d7603e2fd1ff",
+      "url": "https://zenodo.org/records/15059567/files/emissions-hourly-2024-nh.csv?download=1",
+      "bytes": 26571292,
+      "sha256": "80de613f1eedc82a30b6ac502989744fbc165b1c46b2ee9d504b588688b2d33a"
+    }
+  ],
+  "ct_ri": [
+    {
+      "state": "CT",
+      "year": 2024,
+      "record": 15059567,
+      "file": "emissions-hourly-2024-ct.csv",
+      "md5": "95cc2f62f9db36d53ad34e8825bd6260",
+      "publisher_bytes": 92449797,
+      "sha256": "c1e4adf91b350cd369693a2078a921c4b61f4d03c8f703ff28def1fb4a30756d",
+      "url": "https://zenodo.org/records/15059567/files/emissions-hourly-2024-ct.csv?download=1"
+    },
+    {
+      "state": "RI",
+      "year": 2024,
+      "record": 15059567,
+      "file": "emissions-hourly-2024-ri.csv",
+      "md5": "f20f87d915ee6925502200804dfeee96",
+      "publisher_bytes": 23397138,
+      "sha256": "dc68a0eb3ae23e1d6c1d1414ab9cc36d10fdf8c0dae66c12f37831c48ecbb57b",
+      "url": "https://zenodo.org/records/15059567/files/emissions-hourly-2024-ri.csv?download=1"
+    }
+  ],
+  "ma_vt": [
+    {
+      "state": "MA",
+      "year": 2024,
+      "record": 15059567,
+      "file": "emissions-hourly-2024-ma.csv",
+      "available": true,
+      "md5": "90cef8d4ceca17d191d4a46a84402d51",
+      "publisher_bytes": 110894318,
+      "sha256": "c0c51036d977d8ebd8ce11fe3bc429b8c6c36cae5a16586cdeb8c41beb8e87ac",
+      "url": "https://zenodo.org/records/15059567/files/emissions-hourly-2024-ma.csv?download=1"
+    },
+    {
+      "state": "VT",
+      "year": 2024,
+      "record": 15059567,
+      "file": "emissions-hourly-2024-vt.csv",
+      "available": true,
+      "md5": "8d9d217799e0b7ae92ce5b19b897f7d7",
+      "publisher_bytes": 6162797,
+      "sha256": "f97e512dbbef520aade2aed87a07ffb98419b657da618bbd52539f368d897bcc",
+      "url": "https://zenodo.org/records/15059567/files/emissions-hourly-2024-vt.csv?download=1"
+    }
+  ]
+}

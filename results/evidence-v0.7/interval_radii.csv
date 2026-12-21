@@ -1,0 +1,19 @@
+model,level,unit_type,site,n,high,down,up
+de_reference,global,all,all,32305,259,0.017352642416169274,0.23763799791204016
+de_reference,type,Combined cycle,all,30747,258,0.017352642416169274,0.23990982339867079
+de_reference,site_high,Combined cycle,RI:3236,1747,121,,0.23763799791204016
+de_reference,hierarchical,Combined cycle,all,30747,258,0.017352642416169274,0.23990982339867079
+de_reference,type,Combustion turbine,all,1558,1,0.029128305264918004,0.23763799791204016
+de_reference,hierarchical,Combustion turbine,all,1558,1,0.029128305264918004,0.23763799791204016
+pooled_ridge,global,all,all,32305,259,0.016354681495397136,0.22190964773231708
+pooled_ridge,type,Combined cycle,all,30747,258,0.016354681495397136,0.22478407443371043
+pooled_ridge,site_high,Combined cycle,RI:3236,1747,121,,0.22478407443371043
+pooled_ridge,hierarchical,Combined cycle,all,30747,258,0.016354681495397136,0.22478407443371043
+pooled_ridge,type,Combustion turbine,all,1558,1,0.031242007637857748,0.22190964773231708
+pooled_ridge,hierarchical,Combustion turbine,all,1558,1,0.031242007637857748,0.22190964773231708
+facility_tail_ridge,global,all,all,32305,259,0.04744136639433055,0.16992059133550003
+facility_tail_ridge,type,Combined cycle,all,30747,258,0.048061723091546604,0.17168328768522337
+facility_tail_ridge,site_high,Combined cycle,RI:3236,1747,121,,0.16557715563880668
+facility_tail_ridge,hierarchical,Combined cycle,all,30747,258,0.048061723091546604,0.17168328768522337
+facility_tail_ridge,type,Combustion turbine,all,1558,1,0.04744136639433055,0.16992059133550003
+facility_tail_ridge,hierarchical,Combustion turbine,all,1558,1,0.04744136639433055,0.16992059133550003

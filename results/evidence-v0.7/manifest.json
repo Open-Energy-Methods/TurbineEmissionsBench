@@ -1,0 +1,25 @@
+{
+  "protocol": "TEB-v0.7-hierarchical-rare-event-v1",
+  "protocol_sha256": "68fc28e5f329370f529ac71d7b7dd3590833e210ab34db571c47de7f64be9632",
+  "development_only": false,
+  "p90": 0.074,
+  "training_rows": 51759,
+  "training_high": 1821,
+  "risk_cal_rows": 11462,
+  "threshold_cal_rows": 32305,
+  "reused_rows": 105637,
+  "new_source_eligible_rows": {
+    "MA": 69024,
+    "VT": 0
+  },
+  "new_test_rows": {
+    "MA": 40725,
+    "VT": 0
+  },
+  "new_test_facilities": 16,
+  "points_rows": 878172,
+  "warnings_rows": 439086,
+  "risks_rows": 292724,
+  "rare_factor": 5.236735026684419,
+  "calibration_rows": 87534
+}
