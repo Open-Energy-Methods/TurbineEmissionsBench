@@ -26,6 +26,7 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt scipy==1.17.0
       - run: python download_data.py
+      - run: python study.py
       - run: python -m pytest -q
       - uses: actions/download-artifact@v4
         with:
