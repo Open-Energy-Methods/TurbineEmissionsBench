@@ -1,0 +1,21 @@
+name: Pin v0.7 remaining New England holdout metadata
+on:
+  push:
+    paths:
+      - .github/workflows/rare-source-v07.yml
+  workflow_dispatch:
+jobs:
+  source-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python acquire_rare.py --metadata-only
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v07-publisher-metadata
+          path: data/external/rare_metadata.json
+          if-no-files-found: error
