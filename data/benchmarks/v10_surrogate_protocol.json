@@ -1,0 +1,179 @@
+{
+  "protocol": "TEB-v0.10-conditional-surrogate-v1",
+  "scope": "Conditional synthetic GRI interpolation; mechanism model-form sensitivity, not field or operating qualification.",
+  "upstream_commit": "0dac7fe1164f33e966707d2f17751d9d61eb18c2",
+  "upstream_files_sha256": {
+    "combustion_bench/mixtures.py": "0ce6d3bb5c4e29e8cb65404550aa8e1f8d62677074d3b22fe8c54ab403703cb4",
+    "combustion_bench/reactor_network.py": "6ae764856b585038dd11eac3de66f9d60de89ab11456a9101276d7ca9881103d",
+    "combustion_bench/quench.py": "f316563076cbdb3282e825483cb006a513e220b73fc6e6ad9497b944949c5a31",
+    "combustion_bench/__init__.py": "b9c07873567eb5255c295f792c59f31bbb4dc3814d5c7ae27791311f2741c23a",
+    "combustion_bench/residence_audit.py": "20fffb9d17606e90804edcf30b176c7ebb147c26c241c411185c283cf7510819",
+    "scripts/run_quench.py": "fdbe123e98ac06777843913541613fbc6408f884ed612d7fc9a736fdb2512917",
+    "combustion_bench/mechanism_compare.py": "15edb76a6d1dcfc03ee5aa108ed118b508a75ddc02157f10b8be31403008efad"
+  },
+  "v09_protocol_sha256": "c35e601b531d269067c2490e994b5c6a715ecca6cf5174bb421217d4e0a76b6f",
+  "gri_sha256": "06650b1e0ee0012f6903d5328b1bb218cb6007d07f8ebe375d18f24811039345",
+  "cantera_version": "3.2.0",
+  "training": {
+    "artifact_id": 17492181076,
+    "run": 50926988925,
+    "zip_sha256": "53d3b0fb016ea5616b8dc303f9c8b89be18192fe255a995f38c4ee30b02857b1",
+    "case_member_sha256": "9e1a0656d119291f3eee12e616eeaf8d208f1cadfb3eafb6c341b8335e2bc1e5",
+    "stage_member_sha256": "107080b741e31d993436403b986da5d3289555df8c6722d339e7738e44dcddcc",
+    "projection": "data/benchmarks/v10_train.csv",
+    "projection_sha256": "745bbda7610a337478d48fcdcb8ee0cf42b2a9c7fb8703ebea7ce62708ae6d90",
+    "rows": 324
+  },
+  "alternative": {
+    "artifact_id": 17071325396,
+    "run": 49952865498,
+    "zip_sha256": "96fa3a51b61f1786d5078208f0cd051aa5433fd118ce1e630052c19a9c859503",
+    "member_sha256": "399aba0229213028e3c552cc651e66c471f90c6000c21943ed044a9aee536db3",
+    "projection": "data/benchmarks/v10_mechanism_reference.csv",
+    "projection_sha256": "33d86f035a90889c591432ab537460dc082714dbc478681fa2cb478fe4737f86",
+    "rows": 144,
+    "source": {
+      "label": "CRECK159",
+      "upstream": "CRECKMODELING/Kinetic-Mechanisms",
+      "revision": "640d5b492d849e33c08bfbbd9d3de25dd074c9a4",
+      "path": "Gas-Phase/CoreMechanism_C0-C4/Soot-NOx/C1_C3_HT_NOX_159_2459",
+      "source_format": "CHEMKIN",
+      "converter": "Cantera 3.2.0",
+      "source_files": {
+        "kinetics.CHEMKIN.CKI": {
+          "url": "https://raw.githubusercontent.com/CRECKMODELING/Kinetic-Mechanisms/640d5b492d849e33c08bfbbd9d3de25dd074c9a4/Gas-Phase/CoreMechanism_C0-C4/Soot-NOx/C1_C3_HT_NOX_159_2459/kinetics.CHEMKIN.CKI",
+          "git_blob_sha1": "086298b5614a08ea1755bc1196f7c97be98eb144",
+          "sha256": "edb943704aff0c1996760e63cbc4c842fb32f6ebab8e4e92b5c6c52e20ca4479",
+          "bytes": 331707
+        },
+        "thermo.CHEMKIN.CKT": {
+          "url": "https://raw.githubusercontent.com/CRECKMODELING/Kinetic-Mechanisms/640d5b492d849e33c08bfbbd9d3de25dd074c9a4/Gas-Phase/CoreMechanism_C0-C4/Soot-NOx/C1_C3_HT_NOX_159_2459/thermo.CHEMKIN.CKT",
+          "git_blob_sha1": "da1bf8cfea10f220944f89a0e7f4a851e8d2fa39",
+          "sha256": "c85f93b6e86487238428be35d4184045f536ca2bccab251607f1a1848c2175cc",
+          "bytes": 52013
+        }
+      },
+      "status": "preflight_passed",
+      "references": [
+        "10.1016/j.combustflame.2013.01.001",
+        "10.1002/kin.20802",
+        "10.1016/j.combustflame.2019.10.014",
+        "10.1016/j.proci.2018.06.115"
+      ],
+      "historical_attempt": "Glarborg conversion rejected; see docs/mechanism-source-audit.md",
+      "converter_returncode": 0,
+      "load_warnings": [],
+      "filename": "CRECK159.yaml",
+      "sha256": "30a9e073ab0922e3474742c05b40fec6b8fcfd7608aa08ad7a5b77ddb8529d0a",
+      "phase": "gas",
+      "n_species": 159,
+      "n_reactions": 2459,
+      "min_thermo_K": 300.0,
+      "max_thermo_K": 3500.0,
+      "rate_probes": 10
+    },
+    "source_manifest_sha256": "c4130e9749192b85cccd38c7ca595c567a16af0fd90f07d6269a67564e3bc703"
+  },
+  "design": {
+    "path": "data/benchmarks/v10_offgrid_design.csv",
+    "sha256": "8cc8261b7a19281c372c054be45d623b00f690b7dd8787d7af82c8870240b85b",
+    "generator_seed": 20261222,
+    "calibration_groups": 12,
+    "test_groups": 12,
+    "groups_trajectory_count": 3,
+    "samples_per_trajectory": 2,
+    "mechanism_test_groups": 4,
+    "mechanism_test_trajectories": 2,
+    "rows": 160
+  },
+  "fixed_context": {
+    "T_in_K": 700,
+    "psr_actual_ms": 2,
+    "pfr_ms": 10,
+    "T_air_K": 700,
+    "T_sink_K": 700,
+    "air_O2_mole": 0.21,
+    "air_N2_mole": 0.79,
+    "reporting": "NO2_EQUIVALENT",
+    "energy_basis": "HHV",
+    "boundary": "parcel_exit",
+    "species": "NO+NO2"
+  },
+  "grid": {
+    "p_bar": [
+      5,
+      20
+    ],
+    "h2_vol_pct": [
+      0,
+      30
+    ],
+    "phi_primary": [
+      0.45,
+      0.55,
+      0.6
+    ],
+    "air_mass_per_primary": [
+      0,
+      0.25,
+      0.5
+    ],
+    "specific_UA_W_per_kg_K": [
+      0,
+      100000,
+      500000
+    ],
+    "quench_ms": [
+      1,
+      5,
+      20
+    ]
+  },
+  "model": {
+    "primary": "physics_inventory_log",
+    "baselines": [
+      "linear_rate",
+      "log_rate"
+    ],
+    "primary_transform": "log pressure, linear H2 and phi, log1p(UA/100000), log time, linear air ratio",
+    "method": "tensor multilinear interpolation; separate log primary molar NOx inventory and log exit/primary retention; exact analytical fuel denominator; no fit or tuning on new data",
+    "uncertainty": "group-max absolute log residual, calibration-only rank ceil((n+1)*0.8), group coverage on frozen test; nominal synthetic design only; alternative archived ratio envelope min(1,min ratio), max(1,max ratio) only within historical rectangular support",
+    "missing_context": "reject missing or out-of-domain context; conditional grid sensitivity with no probabilities"
+  },
+  "mass_constants": {
+    "CH4": 16.043,
+    "H2": 2.016,
+    "O2": 31.998,
+    "N2": 28.014,
+    "NO2_kg_mol": 0.046005,
+    "kg_lb": 0.45359237,
+    "J_MMBtu": 1055055852.62,
+    "CH4_LHV": 50025395.9034379,
+    "CH4_HHV": 55510436.23662448,
+    "H2_LHV": 119952689.3089377,
+    "H2_HHV": 141777218.5910092
+  },
+  "gates": {
+    "median_APE_max": 0.1,
+    "p90_APE_max": 0.2,
+    "test_group_coverage_min": 0.75,
+    "interval_upper_lower_ratio_max": 2.5,
+    "mechanism_ratio_envelope_coverage_min": 0.8,
+    "mechanism_combined_envelope_coverage_min": 0.8,
+    "training_rate_reconstruction_rtol": 1e-10,
+    "primary_and_parcel_gates": {
+      "historical_temperature_atol_K": 0.005,
+      "historical_inventory_rtol": 0.0001,
+      "historical_inventory_atol_mol_kg": 1e-10,
+      "mass_relative": 1e-06,
+      "element_mass_fraction_absolute": 1e-06,
+      "primary_enthalpy_scaled": 1e-05,
+      "mix_scaled": 1e-07,
+      "parcel_energy_scaled": 0.0005,
+      "rate_path_relative": 1e-10,
+      "rate_path_absolute_lb_mmbtu": 1e-12,
+      "fuel_stoichiometric_mass_relative": 1e-10
+    }
+  },
+  "qualification": "All synthetic research gates; no deployment implication. Record failures without tuning; 20 bar GRI extrapolative. Alternative envelope is not a calibrated probability or truth."
+}
