@@ -1,0 +1,112 @@
+{
+  "protocol": "TEB-v0.9-physical-bridge-v1",
+  "scope": "Synthetic forward chemistry, no field inference, no engine accuracy, no operational qualification.",
+  "upstream_repo": "Open-Energy-Methods/CombustionBench",
+  "upstream_commit": "0dac7fe1164f33e966707d2f17751d9d61eb18c2",
+  "upstream_files_sha256": {
+    "combustion_bench/mixtures.py": "0ce6d3bb5c4e29e8cb65404550aa8e1f8d62677074d3b22fe8c54ab403703cb4",
+    "combustion_bench/reactor_network.py": "6ae764856b585038dd11eac3de66f9d60de89ab11456a9101276d7ca9881103d",
+    "combustion_bench/quench.py": "f316563076cbdb3282e825483cb006a513e220b73fc6e6ad9497b944949c5a31",
+    "combustion_bench/__init__.py": "b9c07873567eb5255c295f792c59f31bbb4dc3814d5c7ae27791311f2741c23a",
+    "combustion_bench/residence_audit.py": "20fffb9d17606e90804edcf30b176c7ebb147c26c241c411185c283cf7510819",
+    "scripts/run_quench.py": "fdbe123e98ac06777843913541613fbc6408f884ed612d7fc9a736fdb2512917"
+  },
+  "mechanism": {
+    "name": "gri30.yaml",
+    "cantera": "3.2.0",
+    "sha256": "06650b1e0ee0012f6903d5328b1bb218cb6007d07f8ebe375d18f24811039345",
+    "release_source": "https://github.com/Cantera/cantera/blob/v3.2.0/data/gri30.yaml"
+  },
+  "historical_reference": {
+    "commit": "f6d9a5cbba36877ecc8c967287bbfa474e99d649",
+    "run": 49933714611,
+    "artifact_id": 17060718590,
+    "archive_sha256": "4de83bbab8e24585a315d73d27c8b78c22357b60bae9214befe16f131cccb8e1",
+    "member": "results/quench/quench_sweep.csv",
+    "member_sha256": "a84bd3716a644ae9d5f8b6d76288c6e06e73dd90715bf6acadfb39d9eac4948e",
+    "projection": "data/benchmarks/v09_quench_reference.csv",
+    "projection_sha256": "1306125d18e1d2db0e87301a7c37ee88ebebca3a20628b27d9b129f1f162682f",
+    "keys": [
+      "p_bar",
+      "h2_vol_pct",
+      "phi_primary",
+      "air_mass_per_primary",
+      "specific_UA_W_per_kg_K",
+      "quench_ms"
+    ],
+    "values": [
+      "exit_T_K",
+      "exit_NO_mol_per_kg_primary",
+      "exit_NO2_mol_per_kg_primary",
+      "exit_CO_mol_per_kg_primary"
+    ],
+    "rows": 324
+  },
+  "grid": {
+    "p_bar": [
+      5,
+      20
+    ],
+    "h2_vol_pct": [
+      0,
+      30
+    ],
+    "phi_primary": [
+      0.45,
+      0.55,
+      0.6
+    ],
+    "air_mass_per_primary": [
+      0,
+      0.25,
+      0.5
+    ],
+    "specific_UA_W_per_kg_K": [
+      0,
+      100000,
+      500000
+    ],
+    "quench_ms": [
+      1,
+      5,
+      20
+    ],
+    "T_in_K": 700,
+    "T_air_K": 700,
+    "T_sink_K": 700,
+    "psr_actual_ms": 2,
+    "pfr_ms": 10,
+    "quadrature_samples_per_interval": 160
+  },
+  "gates": {
+    "historical_temperature_atol_K": 0.005,
+    "historical_inventory_rtol": 0.0001,
+    "historical_inventory_atol_mol_kg": 1e-10,
+    "mass_relative": 1e-06,
+    "element_mass_fraction_absolute": 1e-06,
+    "primary_enthalpy_scaled": 1e-05,
+    "mix_scaled": 1e-07,
+    "parcel_energy_scaled": 0.0005,
+    "rate_path_relative": 1e-10,
+    "rate_path_absolute_lb_mmbtu": 1e-12,
+    "fuel_stoichiometric_mass_relative": 1e-10
+  },
+  "rate_convention": {
+    "NOx": "NO+NO2 as NO2 equivalent; N2O and other nitrogen species excluded",
+    "energy": [
+      "LHV",
+      "HHV"
+    ],
+    "reference_T_K": 298.15,
+    "reference_P_Pa": 101325,
+    "J_per_MMBtu_IT": 1055055852.62,
+    "kg_per_lb": 0.45359237,
+    "MW_NO2_kg_per_mol": 0.046005
+  },
+  "field_sources": {
+    "v08_manifest_sha256": "2c4a08d356f16332fd4fcfccbb21e17413782d67603acaa9f926fd29c0acc0dc",
+    "v08_metrics_sha256": "68830fe942302c1e049992192b17cc64f8ba8625e16258131f6ff69cd26b9ddc",
+    "uci_manifest_sha256": "8ee07f459f7171b5551bdcbb533f7f1bb8fc3618bd21804e6c1e3ec78a562936",
+    "scope": "Structural readiness of the exact benchmark-used schema, not missingness in all raw source columns. No field labels used in chemistry."
+  }
+}
