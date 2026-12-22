@@ -1,0 +1,45 @@
+name: Verify v0.11 measured laboratory JSR comparison
+on:
+  push:
+    paths:
+      - external_jsr.py
+      - audit_v11.py
+      - verify_v11_replay.py
+      - tests/test_external_jsr.py
+      - data/benchmarks/v11_*
+      - .github/workflows/external-jsr-v11.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      COMBUSTIONBENCH_PATH: upstream
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Open-Energy-Methods/CombustionBench
+          ref: 0dac7fe1164f33e966707d2f17751d9d61eb18c2
+          path: upstream
+          persist-credentials: false
+      - run: test "$(git -C upstream rev-parse HEAD)" = "0dac7fe1164f33e966707d2f17751d9d61eb18c2"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-bridge.txt
+      - run: python -m pytest -q -W error tests/test_physical_bridge.py tests/test_conditional_surrogate.py tests/test_external_jsr.py
+      - run: python -W error external_jsr.py --upstream upstream --cache reference
+      - run: python audit_v11.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v11-measured-jsr-evidence
+          path: results/v0.11-jsr/
+          if-no-files-found: error
