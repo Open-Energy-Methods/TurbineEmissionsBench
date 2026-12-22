@@ -1,0 +1,63 @@
+{
+  "protocol": "TEB-v0.11-external-JSR-v1",
+  "source": {
+    "citation": "Malte, Edmonds, Lee, Novosselov, Polagye and Fackler (2007), 5th US Combustion Meeting, paper E38, appendices A1, A4 and A6",
+    "url": "https://faculty.washington.edu/malte/pubs/conferences/Malte%2C%20et%20al%20-%202007paper.pdf",
+    "selection": "All reported pure methane and pure hydrogen rows in tables A1, A4 and A6; no digitization; excludes other fuel mixtures and no invented data. Numeric factual subset, attribution retained; PDF not redistributed.",
+    "csv": "data/benchmarks/v11_jsr_measurements.csv",
+    "sha256": "05f1d253d4bfc7a4ee1b40a592f628ebb37f64ed0f8765327a8f50f5f30f1862",
+    "counts": {
+      "CH4_16cc": 5,
+      "CH4_64cc": 15,
+      "H2_64cc": 19
+    },
+    "published_basis": "NOx ppmv dry corrected to 15% O2; reactor recirculation zone sample, not stack",
+    "uncertainty": "Not per-row quantified. Approximate 1 ppm band discussed for hydrocarbon data; not a confidence interval. H2 peak temperature may exceed reported recirculation temperature by 10\u201320 K."
+  },
+  "upstream_commit": "0dac7fe1164f33e966707d2f17751d9d61eb18c2",
+  "v10_protocol_sha256": "8383f82ec7230151d297e4096a571ad8c8a4ded3b4ff5eca83e25c34e1fd53e7",
+  "mechanisms": [
+    "GRI30",
+    "CRECK159"
+  ],
+  "reactor": {
+    "type": "isothermal ideal-gas constant-pressure perfectly stirred reactor",
+    "T": "reported corrected combustion temperature; no fit or energy prediction",
+    "P_Pa": 101325,
+    "actual_residence": "instantaneous inventory / inlet mass flow",
+    "air": {
+      "O2": 0.21,
+      "N2": 0.79
+    },
+    "O2_air_reference_pct": 20.9,
+    "O2_target_pct": 15,
+    "initial_state": "TP chemical equilibrium at measured reactor temperature, feed elemental composition",
+    "horizon_tau": [
+      100,
+      200
+    ],
+    "solver_rtol": 1e-10,
+    "solver_atol": 1e-17,
+    "sensitivity_T_offsets_K": [
+      -20,
+      20
+    ],
+    "sensitivity_residence_multipliers": [
+      0.9,
+      1.1
+    ],
+    "sensitivity_scope": "one-factor-at-a-time, not fit or confidence interval; all rows and both mechanisms"
+  },
+  "gates": {
+    "species_balance_abs": 2e-07,
+    "element_balance_abs": 1e-08,
+    "residence_relative": 1e-10,
+    "refinement_nox_ppmvd15_abs": 1e-05,
+    "refinement_nox_ppmvd15_rel": 1e-05,
+    "reference_O2_reproduction_abs_ppm_for_A1": 0.11,
+    "exploratory_accuracy_abs_ppm": 1.0,
+    "exploratory_accuracy_fraction_per_series": 0.8
+  },
+  "reporting": "All predictions and deviations by series/mechanism, signed bias, MAE, RMSE, median APE, 1 ppm absolute error fraction, O2 residual where measured, +/- T and residence sensitivity envelopes; no pooling alone, no tuning, no inference of stack rate or surrogate external accuracy. Accuracy threshold is a descriptive common benchmark, not regulatory/measurement tolerance. Numerical closure and empirical agreement separately assessed.",
+  "qualification": "Only laboratory component-level conditional chemistry comparison; 0 direct matched v0.10 rows (all 1 atm; different reactor and species basis; H2 outside range). No blended or elevated-pressure external validation, no operational qualification."
+}

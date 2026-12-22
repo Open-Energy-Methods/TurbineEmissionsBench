@@ -1,0 +1,15 @@
+# v0.11 experimental source screen (pre-computation)
+
+The evaluation set is the pure-fuel subset of the University of Washington 2007 conference paper by Malte et al., [paper E38](https://faculty.washington.edu/malte/pubs/conferences/Malte%2C%20et%20al%20-%202007paper.pdf), Appendix A1 (five methane runs), A4 (first fifteen rows, methane as identified in the paper), and A6 (nineteen hydrogen runs). Original numerical table precision retained. No plot digitization, no modeled values used as labels. Table A1 SPP stage-2 temperature is an inlet proxy, not a measured JSR inlet temperature; fixed-temperature chemistry does not depend on feed temperature separately, and implied enthalpy change is conditional on that proxy. Source pressure is atmospheric, not the upstream premixer pressure. A4 does not provide row-level actual oxygen or uncorrected NOx; these remain missing. Table A6 provides actual dry oxygen but not uncorrected NOx. The dry oxygen-corrected endpoint is the directly reported observation. Separate series are dependent runs, not 39 independent devices. These data are new to TEB surrogate evaluation, but independence from historical mechanism development is not established.
+
+Other sources screened (no numeric labels manufactured):
+- Steele et al., DOI 10.1016/0010-2180(94)00070-9: JSR correlation in abstract; a correlation is not row-level raw experimental data.
+- Rutar et al., [high-pressure JSR study](https://faculty.washington.edu/malte/OldSite/pubs/TRS_IGTI_98.pdf): pressure/residence and NOx data in plots; measured and temperature-corrected points differ; no exact tabular series retrieved.
+- Bengtsson et al., DOI 10.1016/S0082-0784(98)80545-6: elevated-pressure methane JSR experiments; row-level data not retrieved.
+- de Persis et al., DOI 10.1016/j.ijhydene.2019.07.002: pressurized counterflow CH4/H2 NO profiles; different geometry and NO-only endpoint, no exact profile table retrieved.
+- DOI 10.1016/j.jaecs.2020.100014: methane/hydrogen boiler flame NOx profiles, different spatial/thermal boundaries; not a JSR or turbine stack.
+- [ETH thesis](https://www.research-collection.ethz.ch/server/api/core/bitstreams/4a8e8df1-680c-44bb-b275-47e15a6cba1d/content): pressure/H2 tests described; exact matched scalar measurements and residence/boundary data not established.
+- [UCI microturbine report](https://zenodo.org/records/10685355): report rather than a checked row-level matched dataset.
+- [ReSpecTh](https://respecth.elte.hu/indirect): prospective machine-readable kinetic experiments; no qualified matched dataset extracted from this catalog in this milestone.
+
+None provides an admitted row for the full v0.10 forward scenario, which requires a common 5–20 bar, 0–30% H2, fixed inlet and actual PSR/PFR time, dilution, cooling and endpoint specification. Do not equate oxygen-corrected lab concentration with HHV-normalized measured turbine rates. This experiment targets the mechanism and idealized well-stirred chemistry conditional on measured temperature, not the two-stage network, thermal predictions, blending response, or emissions compliance.
