@@ -35,7 +35,7 @@ jobs:
       - run: pip install -r requirements.txt -r requirements-bridge.txt scipy==1.17.0
       - run: python download_data.py
       - run: python study.py
-      - run: python -m pytest -q
+      - run: python -m pytest -q tests
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}

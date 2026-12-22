@@ -24,7 +24,7 @@ jobs:
       - run: python study.py
       - run: python diagnostics.py
       - run: python figures.py
-      - run: python -m pytest -q
+      - run: python -m pytest -q tests
       - uses: actions/upload-artifact@v4
         with:
           name: empirical-evidence
