@@ -1,0 +1,11 @@
+{
+  "source_sha256": {
+    "kinetics.CHEMKIN.CKI": "edb943704aff0c1996760e63cbc4c842fb32f6ebab8e4e92b5c6c52e20ca4479",
+    "thermo.CHEMKIN.CKT": "c85f93b6e86487238428be35d4184045f536ca2bccab251607f1a1848c2175cc"
+  },
+  "converted_sha256": "c239a8e877db6bef6cfa396577d8d7bd69b5ce5aae7193e2ae0036ae09827ddb",
+  "species": 159,
+  "reactions": 2459,
+  "finite_rate_probes": 10,
+  "canonical_without_conversion_date_sha256": "c5057ca2ef25278f317cc7228aa0660a25b90e2b17b651d49bc48916c9e6c6eb"
+}

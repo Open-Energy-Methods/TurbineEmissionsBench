@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "direct_rows": 176,
+  "primary_states": 32,
+  "frozen_keys_exact": true,
+  "calibration_groups": 12,
+  "test_groups": 12,
+  "field_predictions": 0,
+  "max_parcel_energy_scaled": 0.00012614720598886497,
+  "max_primary_residual": 1.1720578057978076e-10,
+  "gates_passed": 6,
+  "gates_total": 6,
+  "mechanism_ratio_misses": 3
+}

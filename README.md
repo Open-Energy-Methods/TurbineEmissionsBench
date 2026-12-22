@@ -15,6 +15,9 @@ Units: source-reported mg/m³; reference conditions unresolved. The public recon
 
 The nonlinear model performed better in forward development checks but deteriorated for NOx in 2014–2015. Measured NOx annual mean fell from 70.008 in 2013 to 60.067 in 2014 and 59.891 in 2015. Pooled NOx bias was +3.632 for ridge and +11.285 for boosting. The causes are not identifiable from this dataset.
 
+## v0.10 — conditional physics-informed NOx surrogate
+324 frozen training cases; 144 off-grid calibration/test GRI cases plus 16 matched new GRI/CRECK comparison points (176 direct solver outputs). Primary physics inventory model achieves 7.18% median and 8.54% P90 absolute percentage error on 72 withheld GRI points; ordinary log-rate interpolation has lower absolute RMSE. All six synthetic gates pass; 12/12 test groups covered, historical mechanism bracket 13/16, combined bracket 16/16. Zero field predictions. [Study](docs/conditional-surrogate-v0.10.md), [frozen protocol](data/benchmarks/v10_surrogate_protocol.json), [compact evidence](results/evidence-v0.10).
+ 
 ## v0.9 — CombustionBench physics-to-emissions bridge
 Pinned upstream PSR/PFR/mixing/cooling solver, 324 synthetic cases and 372 stage records; 1,296 historical temperature/species comparisons pass. Explicit wet molar flow, NO2-equivalent mass, fuel-only energy, separate HHV and LHV rates; zero of 183,095 existing EPA/UCI observations has sufficient matched physical context. Not field validation. Hosted CI (16 tests), simulation and audit passed; independent full-row replay passed with explicit post-run near-zero adiabatic enthalpy diagnostic allowance; default strict replay failure preserved. [CI verification](results/evidence-v0.9/ci_verification.json). [Study](docs/physical-bridge-v0.9.md), [frozen protocol](data/benchmarks/v09_physical_bridge_protocol.json), [compact evidence](results/evidence-v0.9).
  

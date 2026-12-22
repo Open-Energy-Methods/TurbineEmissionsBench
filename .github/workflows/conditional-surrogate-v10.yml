@@ -1,0 +1,48 @@
+name: Verify v0.10 conditional physics surrogate
+on:
+  push:
+    paths:
+      - generate_v10.py
+      - conditional_surrogate.py
+      - audit_v10.py
+      - verify_v10_replay.py
+      - tests/test_conditional_surrogate.py
+      - data/benchmarks/v10_*
+      - .github/workflows/conditional-surrogate-v10.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      COMBUSTIONBENCH_PATH: upstream
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Open-Energy-Methods/CombustionBench
+          ref: 0dac7fe1164f33e966707d2f17751d9d61eb18c2
+          path: upstream
+          persist-credentials: false
+      - run: test "$(git -C upstream rev-parse HEAD)" = "0dac7fe1164f33e966707d2f17751d9d61eb18c2"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-bridge.txt
+      - run: python -m pytest -q -W error tests/test_physical_bridge.py tests/test_conditional_surrogate.py
+      - run: python -W error generate_v10.py --upstream upstream --cache reference
+      - run: python conditional_surrogate.py
+      - run: python audit_v10.py
+      - run: python verify_v10_replay.py results/evidence-v0.10 results/v0.10-surrogate --compact
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v10-conditional-surrogate-evidence
+          path: results/v0.10-surrogate/
+          if-no-files-found: error

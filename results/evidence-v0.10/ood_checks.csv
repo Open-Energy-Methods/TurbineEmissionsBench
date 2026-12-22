@@ -1,0 +1,13 @@
+case,status,reason
+pressure_low,NOT_COMPARABLE,out_of_domain:p_bar
+H2_high,NOT_COMPARABLE,out_of_domain:h2_vol_pct
+phi_low,NOT_COMPARABLE,out_of_domain:phi_primary
+time_high,NOT_COMPARABLE,out_of_domain:quench_ms
+UA_high,NOT_COMPARABLE,out_of_domain:specific_UA_W_per_kg_K
+unknown_phi,NOT_COMPARABLE,missing_or_invalid:phi_primary
+unknown_T,NOT_COMPARABLE,missing:T_in_K
+changed_T,NOT_COMPARABLE,unsupported:T_in_K
+changed_PSR,NOT_COMPARABLE,unsupported:psr_actual_ms
+unknown_fuel,NOT_COMPARABLE,missing_or_invalid:h2_vol_pct
+wrong_basis,NOT_COMPARABLE,unsupported:energy_basis
+wrong_boundary,NOT_COMPARABLE,unsupported:boundary

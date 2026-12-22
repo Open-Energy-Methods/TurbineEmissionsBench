@@ -1,0 +1,30 @@
+{
+  "protocol": "TEB-v0.10-conditional-surrogate-v1",
+  "protocol_sha256": "8383f82ec7230151d297e4096a571ad8c8a4ded3b4ff5eca83e25c34e1fd53e7",
+  "train_rows": 324,
+  "models": [
+    "linear_rate",
+    "log_rate",
+    "physics_inventory_log"
+  ],
+  "primary": "physics_inventory_log",
+  "calibration_rows": 72,
+  "test_rows": 72,
+  "mechanism_test_pairs": 16,
+  "calibration_groups": 12,
+  "test_groups": 12,
+  "calibration_rank": 11,
+  "calibration_log_radius": 0.24425479508453804,
+  "test_row_coverage": 1.0,
+  "test_group_coverage": 1.0,
+  "mechanism_ratio_envelope": [
+    0.7160973963617431,
+    1.3450481889032588
+  ],
+  "mechanism_ratio_coverage": 0.8125,
+  "mechanism_combined_coverage": 1.0,
+  "ood_rejections": 12,
+  "grid_checks": 972,
+  "field_predictions": 0,
+  "qualification": "synthetic_gates_pass"
+}

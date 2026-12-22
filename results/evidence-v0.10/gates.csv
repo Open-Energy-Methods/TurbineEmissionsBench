@@ -1,0 +1,7 @@
+gate,value,bound,criterion,status
+median_APE,0.07182389202396788,0.1,<=,pass
+p90_APE,0.08542328854351218,0.2,<=,pass
+group_coverage,1.0,0.75,>=,pass
+interval_upper_lower_ratio,1.629885211863165,2.5,<=,pass
+mechanism_ratio_envelope_coverage,0.8125,0.8,>=,pass
+mechanism_combined_envelope_coverage,1.0,0.8,>=,pass
