@@ -6,12 +6,20 @@ jobs:
     env:
       OMP_NUM_THREADS: '1'
       OPENBLAS_NUM_THREADS: '1'
+      COMBUSTIONBENCH_PATH: upstream
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Open-Energy-Methods/CombustionBench
+          ref: 0dac7fe1164f33e966707d2f17751d9d61eb18c2
+          path: upstream
+          persist-credentials: false
+      - run: test "$(git -C upstream rev-parse HEAD)" = "0dac7fe1164f33e966707d2f17751d9d61eb18c2"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt -r requirements-bridge.txt
       - run: python download_data.py
       - run: python study.py
       - run: python diagnostics.py
