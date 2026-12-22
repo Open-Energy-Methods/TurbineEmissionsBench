@@ -1,0 +1,270 @@
+{
+  "status": "pass",
+  "hosted_status": "pass",
+  "hosted_commit": "516d0eb450999e87d498e53b869dc4855b04fbad",
+  "workflow_run": 50931062339,
+  "job": 157223257632,
+  "tests_passed": 24,
+  "artifact_id": 17491669881,
+  "artifact_sha256": "5d0f037ce66735d884995c1113cda921269e3d94d171584595745c02ce76bec8",
+  "artifact_expires": "2027-03-22T00:02:40Z",
+  "result_artifact_members": {
+    "audit.json": {
+      "bytes": 349,
+      "sha256": "7661ca392e28b9c96924bb3cb62d81a36a4fd081de9bf2db8dba542492f052eb"
+    },
+    "calibration_scores.csv": {
+      "bytes": 327,
+      "sha256": "b5aca5646f2bedf9e38292662508403c7af663e10aac1fb61c70f664834143cb"
+    },
+    "conversion.log": {
+      "bytes": 129,
+      "sha256": "e17ff09b8957dc098a05ca15cda4a99abf494d7f86826e796b72a6952e788880"
+    },
+    "direct.csv": {
+      "bytes": 66665,
+      "sha256": "6b402e87078b86a40b2b0f74e4992dbfa5eef2342e29bd217494a67d741849e7"
+    },
+    "direct_primaries.csv": {
+      "bytes": 9753,
+      "sha256": "6d7378ff68200bf870646295a1b87d34de2cdaeb2305a9b055157c4fa106cdae"
+    },
+    "gates.csv": {
+      "bytes": 312,
+      "sha256": "a34f19e921f6fa52f17065c2ab4f5fb5ea2f1868ad5bfc2eb43397657fa61e04"
+    },
+    "group_metrics.csv": {
+      "bytes": 1301,
+      "sha256": "50aa84237fac38cc0398c35edad5a6ee98b05226b235afa28c477dbe2c283e08"
+    },
+    "manifest.json": {
+      "bytes": 817,
+      "sha256": "96725ffc685aa8f2dd59e2ec2dfd412a3c2a7338fc7bca93e8afc4bdd4ab2979"
+    },
+    "mechanism_provenance.json": {
+      "bytes": 489,
+      "sha256": "364498cb843a5b5e23bdfb54294c16d079b3ccd53c5d156df19153b351ea110b"
+    },
+    "mechanism_test.csv": {
+      "bytes": 3478,
+      "sha256": "81cde3bc3edc715ee7ad558bb0f301108a953f37fa656c4373d81c701fb9924a"
+    },
+    "metrics.csv": {
+      "bytes": 1432,
+      "sha256": "87bd114410f713dcb7286428c4eac7b7020ef4aaa2425176ddb50e1bee044d8c"
+    },
+    "ood_checks.csv": {
+      "bytes": 629,
+      "sha256": "c5bb6c60a7076e10e055643dcca73afb1f27dbe55e3388aa3bd9348d3b776879"
+    },
+    "predictions.csv": {
+      "bytes": 91679,
+      "sha256": "413b3208e9c13cb975c571f85f140a5931be4284af655c9c94660fdf3f0dd8c3"
+    },
+    "sensitivity_grid.csv": {
+      "bytes": 15427,
+      "sha256": "82ec4936d19c0f16008210d307ecec40cc895082d68f59e9e7eaebdcfdea8adf"
+    },
+    "sensitivity_oat.csv": {
+      "bytes": 713,
+      "sha256": "9d937e898465af581670d602a800f921412bd7a0fa461f3db951634dbe69ceda"
+    },
+    "sensitivity_summary.csv": {
+      "bytes": 365,
+      "sha256": "2c1932b8facd44b749b8ad4296a2ae35a43a7b744854b6d123ad77d0d1e25f14"
+    }
+  },
+  "full_replay": {
+    "status": "pass",
+    "compact": false,
+    "rtol": 1e-05,
+    "scientific_atol": 1e-09,
+    "numerical_diagnostic_atol": 1e-07,
+    "rows": {
+      "direct": 176,
+      "direct_primaries": 32,
+      "predictions": 160,
+      "metrics": 9,
+      "calibration_scores": 12,
+      "group_metrics": 28,
+      "mechanism_test": 16,
+      "sensitivity_grid": 162,
+      "sensitivity_summary": 2,
+      "sensitivity_oat": 8,
+      "ood_checks": 12,
+      "gates": 6
+    },
+    "max_absolute_deltas": {
+      "direct:p_bar": 0.0,
+      "direct:h2_vol_pct": 0.0,
+      "direct:phi_primary": 0.0,
+      "direct:air_mass_per_primary": 0.0,
+      "direct:specific_UA_W_per_kg_K": 0.0,
+      "direct:quench_ms": 0.0,
+      "direct:exit_T_K": 0.0,
+      "direct:exit_NO_mol_per_kg_primary": 0.0,
+      "direct:exit_NO2_mol_per_kg_primary": 0.0,
+      "direct:primary_NOx_mol_per_kg_primary": 0.0,
+      "direct:fuel_mass_fraction": 0.0,
+      "direct:hhv_J_kg": 0.0,
+      "direct:nox_lb_mmbtu_hhv": 0.0,
+      "direct:energy_residual_scaled": 0.0,
+      "direct:mass_residual": 0.0,
+      "direct:element_residual": 0.0,
+      "direct:pressure_residual": 0.0,
+      "direct:mix_element_residual": 0.0,
+      "direct:mix_enthalpy_residual_scaled": 0.0,
+      "direct:mix_species_residual": 0.0,
+      "direct_primaries:p_bar": 0.0,
+      "direct_primaries:h2_vol_pct": 0.0,
+      "direct_primaries:phi_primary": 0.0,
+      "direct_primaries:fuel_mass_fraction": 0.0,
+      "direct_primaries:hhv_J_kg": 0.0,
+      "direct_primaries:primary_NOx_mol_per_kg_primary": 0.0,
+      "direct_primaries:T_equilibrium_K": 0.0,
+      "direct_primaries:T_psr_K": 0.0,
+      "direct_primaries:T_primary_K": 0.0,
+      "direct_primaries:actual_psr_ms": 0.0,
+      "direct_primaries:psr_mass_residual": 0.0,
+      "direct_primaries:psr_flow_residual": 0.0,
+      "direct_primaries:psr_enthalpy_residual": 0.0,
+      "direct_primaries:psr_element_residual": 0.0,
+      "direct_primaries:pfr_enthalpy_residual": 0.0,
+      "direct_primaries:pfr_element_residual": 0.0,
+      "direct_primaries:equilibrium_enthalpy_residual": 0.0,
+      "predictions:p_bar": 0.0,
+      "predictions:h2_vol_pct": 0.0,
+      "predictions:phi_primary": 0.0,
+      "predictions:air_mass_per_primary": 0.0,
+      "predictions:specific_UA_W_per_kg_K": 0.0,
+      "predictions:quench_ms": 0.0,
+      "predictions:exit_T_K": 0.0,
+      "predictions:exit_NO_mol_per_kg_primary": 0.0,
+      "predictions:exit_NO2_mol_per_kg_primary": 0.0,
+      "predictions:primary_NOx_mol_per_kg_primary": 0.0,
+      "predictions:fuel_mass_fraction": 0.0,
+      "predictions:hhv_J_kg": 0.0,
+      "predictions:nox_lb_mmbtu_hhv": 0.0,
+      "predictions:energy_residual_scaled": 0.0,
+      "predictions:mass_residual": 0.0,
+      "predictions:element_residual": 0.0,
+      "predictions:pressure_residual": 0.0,
+      "predictions:mix_element_residual": 0.0,
+      "predictions:mix_enthalpy_residual_scaled": 0.0,
+      "predictions:mix_species_residual": 0.0,
+      "predictions:reason": null,
+      "predictions:linear_rate": 0.0,
+      "predictions:log_rate": 1.3877787807814457e-17,
+      "predictions:physics_inventory_log": 0.0,
+      "predictions:interval_lower": 0.0,
+      "predictions:interval_upper": 0.0,
+      "predictions:APE": 0.0,
+      "predictions:mechanism_lower": 0.0,
+      "predictions:mechanism_upper": 0.0,
+      "metrics:mae": 0.0,
+      "metrics:rmse": 4.336808689942018e-19,
+      "metrics:median_APE": 0.0,
+      "metrics:p90_APE": 0.0,
+      "metrics:max_APE": 0.0,
+      "metrics:log_RMSE": 1.3877787807814457e-17,
+      "calibration_scores:score": 0.0,
+      "group_metrics:max_APE": 0.0,
+      "mechanism_test:p_bar": 0.0,
+      "mechanism_test:h2_vol_pct": 0.0,
+      "mechanism_test:phi_primary": 0.0,
+      "mechanism_test:air_mass_per_primary": 0.0,
+      "mechanism_test:specific_UA_W_per_kg_K": 0.0,
+      "mechanism_test:quench_ms": 0.0,
+      "mechanism_test:nox_lb_mmbtu_hhv_gri": 0.0,
+      "mechanism_test:nox_lb_mmbtu_hhv_creck": 0.0,
+      "mechanism_test:rate_ratio": 0.0,
+      "mechanism_test:inventory_ratio": 0.0,
+      "mechanism_test:physics_inventory_log": 0.0,
+      "mechanism_test:mechanism_lower": 0.0,
+      "mechanism_test:mechanism_upper": 0.0,
+      "sensitivity_grid:p_bar": 0.0,
+      "sensitivity_grid:h2_vol_pct": 0.0,
+      "sensitivity_grid:phi_primary": 0.0,
+      "sensitivity_grid:air_mass_per_primary": 0.0,
+      "sensitivity_grid:predicted": 0.0,
+      "sensitivity_grid:lower": 0.0,
+      "sensitivity_grid:upper": 0.0,
+      "sensitivity_summary:min_rate": 0.0,
+      "sensitivity_summary:max_rate": 0.0,
+      "sensitivity_summary:max_to_min": 0.0,
+      "sensitivity_summary:min_interval": 0.0,
+      "sensitivity_summary:max_interval": 0.0,
+      "sensitivity_oat:min_rate": 0.0,
+      "sensitivity_oat:max_rate": 0.0,
+      "sensitivity_oat:max_to_min": 0.0,
+      "gates:value": 0.0,
+      "gates:bound": 0.0
+    }
+  },
+  "downloaded_audit": {
+    "status": "pass",
+    "direct_rows": 176,
+    "primary_states": 32,
+    "frozen_keys_exact": true,
+    "calibration_groups": 12,
+    "test_groups": 12,
+    "field_predictions": 0,
+    "max_parcel_energy_scaled": 0.00012614720598886497,
+    "max_primary_residual": 1.1720578057978076e-10,
+    "gates_passed": 6,
+    "gates_total": 6,
+    "mechanism_ratio_misses": 3
+  },
+  "local_mechanism_provenance": {
+    "source_sha256": {
+      "kinetics.CHEMKIN.CKI": "edb943704aff0c1996760e63cbc4c842fb32f6ebab8e4e92b5c6c52e20ca4479",
+      "thermo.CHEMKIN.CKT": "c85f93b6e86487238428be35d4184045f536ca2bccab251607f1a1848c2175cc"
+    },
+    "converted_sha256": "c239a8e877db6bef6cfa396577d8d7bd69b5ce5aae7193e2ae0036ae09827ddb",
+    "species": 159,
+    "reactions": 2459,
+    "finite_rate_probes": 10,
+    "canonical_without_conversion_date_sha256": "c5057ca2ef25278f317cc7228aa0660a25b90e2b17b651d49bc48916c9e6c6eb"
+  },
+  "hosted_mechanism_provenance": {
+    "canonical_without_conversion_date_sha256": "c5057ca2ef25278f317cc7228aa0660a25b90e2b17b651d49bc48916c9e6c6eb",
+    "source_sha256": {
+      "kinetics.CHEMKIN.CKI": "edb943704aff0c1996760e63cbc4c842fb32f6ebab8e4e92b5c6c52e20ca4479",
+      "thermo.CHEMKIN.CKT": "c85f93b6e86487238428be35d4184045f536ca2bccab251607f1a1848c2175cc"
+    },
+    "converted_sha256": "7f45f07f635fb49d9db386aa04c8f9114be7febb8fbd8b3f3148e7a9aed9c7f6",
+    "species": 159,
+    "reactions": 2459,
+    "finite_rate_probes": 10
+  },
+  "regression_workflows": {
+    "fixed_commit": "6f491f36235408c240d014bae2c9f304a1fc051d",
+    "empirical": {
+      "run": 50931420679,
+      "job": 157224484753,
+      "tests_passed": 100,
+      "status": "pass"
+    },
+    "v08": {
+      "run": 50931420656,
+      "job": 157224484177,
+      "tests_passed": 100,
+      "status": "pass",
+      "v08_compact_replay": "pass"
+    },
+    "earlier_failures": [
+      {
+        "run": 50931062697,
+        "cause": "Missing Cantera in repository-wide empirical regression environment; 97 tests passed, three failed"
+      },
+      {
+        "run": 50931244157,
+        "cause": "Recursive pytest collection included unrelated nested upstream tests; 30 collection errors"
+      },
+      {
+        "run": 50931244276,
+        "cause": "Same nested upstream collection issue in v0.8 workflow"
+      }
+    ]
+  }
+}

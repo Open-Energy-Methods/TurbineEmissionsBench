@@ -32,6 +32,11 @@ All six frozen synthetic research gates pass (median APE 10%, P90 APE 20%, group
 ## Conditional sensitivity to unknown inputs
 At 8 bar/15 vol% H2, vary phi, air ratio, UA and time on original grid, holding all fixed context. 81 scenario rates span 0.00810–0.25420 lb/MMBtu HHV, ratio 31.4. At 15 bar/10 vol% H2, 81 span 0.00572–0.32229, ratio 56.4. These are discrete scenario ranges, not bounds on continuous domain, probabilistic estimates or observed engine uncertainty. The one-at-a-time phi variation at specified base produces factors 15.3 and 24.9 respectively. An unknown T or residence time is not covered; no missing state is silently inferred. The earlier v0.9 183,095 field rows remain non-comparable.
 
+## Hosted and independent verification
+[Dedicated v0.10 workflow 50931062339](https://github.com/Open-Energy-Methods/TurbineEmissionsBench/actions/runs/50931062339): 24 bridge/surrogate tests, all 176 direct solves, audit and compact replay passed. The downloaded SHA-256-verified artifact passed independent local re-audit and full replay of 623 rows across 12 output CSVs (176 direct and 160 prediction records; other tables include primary states, calibration, diagnostics and sensitivity). Maximum numeric difference 1.39e-17 in the units of the affected value; no replay allowance was relaxed. Both strict CRECK source hashes and conversion-date-normalized YAML hashes match. [Verification receipt](../results/evidence-v0.10/ci_verification.json).
+
+The legacy repository-wide CI initially lacked Cantera and then collected unrelated tests from the nested upstream checkout. Workflow-only corrections add pinned dependencies and scope pytest discovery to the entire TurbineEmissionsBench tests directory. [Full empirical regression](https://github.com/Open-Energy-Methods/TurbineEmissionsBench/actions/runs/50931420679) and [v0.8 regression/replay](https://github.com/Open-Energy-Methods/TurbineEmissionsBench/actions/runs/50931420656) both passed 100 tests; v0.8 also passed the historical simulation and compact replay. Earlier failed runs remain documented, with no change to earlier models.
+
 ## Reproduce
 From TurbineEmissionsBench, checkout CombustionBench at its pinned 0dac7fe commit, then:
 ```sh
