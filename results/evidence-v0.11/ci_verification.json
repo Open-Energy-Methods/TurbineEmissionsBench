@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "protocol_commit": "d733b545f700ef78951892352515864d0c391394",
+  "implementation_commit": "a9d147e40845c133cca2a253dbb22460d997f0a6",
+  "upstream_commit": "0dac7fe1164f33e966707d2f17751d9d61eb18c2",
+  "workflow_run": 50933139774,
+  "job_id": 157230310306,
+  "workflow_result": "success",
+  "focused_tests_passed": 31,
+  "general_regression_run": 50933139805,
+  "general_regression_job": 157230310203,
+  "general_regression_tests_passed": 107,
+  "artifact_id": 17494532498,
+  "artifact_sha256": "74ac95986dbf2e362d501e137e7ffce588956ca695064d8d9f943812d5c494c2",
+  "artifact_digest_verified": true,
+  "independent_replay": {
+    "direct.csv": {
+      "rows": 390,
+      "max_absolute_numeric_difference_mixed_units": 0.0
+    },
+    "comparison.csv": {
+      "rows": 78,
+      "max_absolute_numeric_difference_mixed_units": 0.0
+    },
+    "metrics.csv": {
+      "rows": 6,
+      "max_absolute_numeric_difference_mixed_units": 0.0
+    }
+  },
+  "independent_hosted_output_audit": {
+    "status": "PASS",
+    "direct_rows": 390,
+    "comparison_rows": 78,
+    "series_mechanism_metric_rows": 6,
+    "experimental_accuracy_passes": 0,
+    "experimental_accuracy_failures": 6,
+    "full_turbine_qualification": false
+  },
+  "files": {
+    "direct.csv": {
+      "local_sha256": "7e082f5dd5d2d8bd3b6ce9bf9ab18d2a6b604f0b430efe5dc8524310404a3d18",
+      "hosted_sha256": "7e082f5dd5d2d8bd3b6ce9bf9ab18d2a6b604f0b430efe5dc8524310404a3d18",
+      "byte_identical": true
+    },
+    "comparison.csv": {
+      "local_sha256": "fa4d6dc7bc0d2fba30edcc4cf32bcc1709b479096f2a3f23f344b21879b50144",
+      "hosted_sha256": "fa4d6dc7bc0d2fba30edcc4cf32bcc1709b479096f2a3f23f344b21879b50144",
+      "byte_identical": true
+    },
+    "metrics.csv": {
+      "local_sha256": "f19449544ada5df647a257460f723ffb371def6c1360fd197f97cf5b5b94d188",
+      "hosted_sha256": "f19449544ada5df647a257460f723ffb371def6c1360fd197f97cf5b5b94d188",
+      "byte_identical": true
+    },
+    "audit.json": {
+      "local_sha256": "86c8cd0ac2db5b798b3e8dd50fa74c97074b7b9644cc9b8ca2024127d154874e",
+      "hosted_sha256": "86c8cd0ac2db5b798b3e8dd50fa74c97074b7b9644cc9b8ca2024127d154874e",
+      "byte_identical": true
+    },
+    "manifest.json": {
+      "local_sha256": "7024e42c0378336d29fb8dadc16219b38f3a16aff6244cd9a5915f69c4029046",
+      "hosted_sha256": "e44d7faf8ae357cf3278b16097bb83a36f490446d57f9edd49cb4de2ece80a9c",
+      "byte_identical": false
+    }
+  },
+  "replay_note": "Full independent local and hosted numerical generation; 474 output table records with matching schema, keys and numeric values; converted mechanism timestamp differs if present, normalized source hash matches. Accuracy failures are preserved, not reclassified."
+}

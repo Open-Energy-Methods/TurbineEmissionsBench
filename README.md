@@ -15,6 +15,12 @@ Units: source-reported mg/m³; reference conditions unresolved. The public recon
 
 The nonlinear model performed better in forward development checks but deteriorated for NOx in 2014–2015. Measured NOx annual mean fell from 70.008 in 2013 to 60.067 in 2014 and 59.891 in 2015. Pooled NOx bias was +3.632 for ridge and +11.285 for boosting. The causes are not identifiable from this dataset.
 
+## Application portfolio freeze — 2026-12-22
+[Combustion Engineer portfolio scope and evidence guide](docs/combustion-engineer-freeze.md). CombustionBench D20b and TEB v0.11 are the bounded research snapshots; no deployment qualification.
+
+## v0.11 — external laboratory NOx challenge
+39 published pure CH4/H2 atmospheric jet-stirred reactor measurements; 390 direct simulations and 78 nominal comparisons. All numerical gates pass; **0/6 predeclared experimental accuracy groups pass**. CRECK has lower MAE than GRI in each of the three series, but both consistently overpredict methane NOx. No fitting and no direct external validation of the v0.10 turbine surrogate. Hosted 31 focused tests, independent replay of all 474 table rows (identical numerical values), and 107-test general regression pass. [CI receipt](results/evidence-v0.11/ci_verification.json). [Study](docs/external-jsr-v0.11.md), [frozen protocol](data/benchmarks/v11_jsr_protocol.json), [evidence](results/evidence-v0.11).
+
 ## v0.10 — conditional physics-informed NOx surrogate
 324 frozen training cases; 144 off-grid calibration/test GRI cases plus 16 matched new GRI/CRECK comparison points (176 direct solver outputs). Primary physics inventory model achieves 7.18% median and 8.54% P90 absolute percentage error on 72 withheld GRI points; ordinary log-rate interpolation has lower absolute RMSE. All six synthetic gates pass; 12/12 test groups covered, historical mechanism bracket 13/16, combined bracket 16/16. Zero field predictions. Hosted 24 tests, full 623-row replay and 100-test repository-wide regression pass. [CI verification](results/evidence-v0.10/ci_verification.json). [Study](docs/conditional-surrogate-v0.10.md), [frozen protocol](data/benchmarks/v10_surrogate_protocol.json), [compact evidence](results/evidence-v0.10).
  

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "direct_rows": 390,
+  "comparison_rows": 78,
+  "series_mechanism_metric_rows": 6,
+  "experimental_accuracy_passes": 0,
+  "experimental_accuracy_failures": 6,
+  "full_turbine_qualification": false
+}

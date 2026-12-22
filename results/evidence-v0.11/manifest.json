@@ -1,0 +1,31 @@
+{
+  "source_rows": 39,
+  "nominal_comparisons": 78,
+  "direct_solves": 390,
+  "series_groups": 3,
+  "measured_field_rows_comparable_to_v10": 0,
+  "mechanism_provenance": {
+    "canonical_without_conversion_date_sha256": "c5057ca2ef25278f317cc7228aa0660a25b90e2b17b651d49bc48916c9e6c6eb",
+    "source_sha256": {
+      "kinetics.CHEMKIN.CKI": "edb943704aff0c1996760e63cbc4c842fb32f6ebab8e4e92b5c6c52e20ca4479",
+      "thermo.CHEMKIN.CKT": "c85f93b6e86487238428be35d4184045f536ca2bccab251607f1a1848c2175cc"
+    },
+    "converted_sha256": "8b0bfbcf516fa8fc2c0816f9be6104e4c4f9acd054d378e49f4a623a9333d7c0",
+    "species": 159,
+    "reactions": 2459,
+    "finite_rate_probes": 10
+  },
+  "closure_maxima": {
+    "species_balance_abs": 1.8487433806058107e-11,
+    "element_balance_abs": 3.752553823233029e-14,
+    "residence_relative": 2.220446049250313e-16,
+    "flow_relative": 2.063904602778166e-13,
+    "refinement_abs_ppm": 2.991934699991816e-09
+  },
+  "descriptive_accuracy_gates_pass": 0,
+  "descriptive_accuracy_gates_total": 6,
+  "protocol_sha256": "65901c8b88400cd47327f31495227270381be4a52221b422d48fc574e4e4d1d2",
+  "source_sha256": "05f1d253d4bfc7a4ee1b40a592f628ebb37f64ed0f8765327a8f50f5f30f1862",
+  "basis": "NO+NO2 ppmv dry @ 15% O2",
+  "scope": "Only laboratory component-level conditional chemistry comparison; 0 direct matched v0.10 rows (all 1 atm; different reactor and species basis; H2 outside range). No blended or elevated-pressure external validation, no operational qualification."
+}
